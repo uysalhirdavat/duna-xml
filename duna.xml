@@ -4,7 +4,7 @@
     <id>3141</id>
     <code>T3141</code>
     <label>DUNA DEPO TESLİMİ</label>
-    <stock>99888</stock>
+    <stock>99886</stock>
     <details><![CDATA[<h2>DUNA DEPO TESLİMİ</h2>]]></details>
     <currency>TL</currency>
     <price1>0.01</price1>
@@ -25,10 +25,10 @@
     <id>3311</id>
     <code>S50040-36</code>
     <label>SUN-FIX Macun Kaynak, UNIVERSAL VERWENDBAR, 40gr, 36 Adet</label>
-    <stock>2228</stock>
+    <stock>2227</stock>
     <details><![CDATA[<h2>SUN-FIX Macun Kaynak, UNIVERSAL VERWENDBAR, 40gr, 36 Adet</h2>]]></details>
     <currency>TL</currency>
-    <price1>6311.13</price1>
+    <price1>6305.08</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>SUN-FIX</brand>
@@ -49,7 +49,7 @@
     <stock>103</stock>
     <details><![CDATA[<h2>SUN-FIX Macun Kaynak, UNIVERSAL VERWENDBAR, 100gr, 24 Adet</h2>]]></details>
     <currency>TL</currency>
-    <price1>8705.39</price1>
+    <price1>8697.03</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>SUN-FIX</brand>
@@ -70,7 +70,7 @@
     <stock>694</stock>
     <details><![CDATA[<h2>SUN-FIX Macun Kaynak, AQUA, 12 Adet</h2>]]></details>
     <currency>TL</currency>
-    <price1>4194.05</price1>
+    <price1>4190.02</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>SUN-FIX</brand>
@@ -91,7 +91,7 @@
     <stock>624</stock>
     <details><![CDATA[<h2>SUN-FIX Epoxy Adhesive, QUICK (12 Pieces)</h2>]]></details>
     <currency>TL</currency>
-    <price1>3676.18</price1>
+    <price1>3672.65</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>SUN-FIX</brand>
@@ -112,7 +112,7 @@
     <stock>1821</stock>
     <details><![CDATA[<h2>SUN-FIX Liquid Epoxy Adhesive, LIQUID</h2>]]></details>
     <currency>TL</currency>
-    <price1>510.58</price1>
+    <price1>510.09</price1>
     <tax>20</tax>
     <barcode>4260122890040</barcode>
     <brand>SUN-FIX</brand>
@@ -133,7 +133,7 @@
     <stock>535</stock>
     <details><![CDATA[<h2>SUN-FIX Liquid Epoxy Adhesive, TRANSPARENT</h2>]]></details>
     <currency>TL</currency>
-    <price1>510.58</price1>
+    <price1>510.09</price1>
     <tax>20</tax>
     <barcode>4260122890095</barcode>
     <brand>SUN-FIX</brand>
@@ -154,7 +154,7 @@
     <stock>7</stock>
     <details><![CDATA[<h2>SUN-FIX Instant Adhesive, SEKUNDEN KLEBER</h2>]]></details>
     <currency>TL</currency>
-    <price1>189.64</price1>
+    <price1>189.46</price1>
     <tax>20</tax>
     <barcode>4024596014698</barcode>
     <brand>SUN-FIX</brand>
@@ -175,7 +175,7 @@
     <stock>132</stock>
     <details><![CDATA[<h2>SUN-FIX Thread Locker, 10ml, LOCK SF 99-243</h2>]]></details>
     <currency>TL</currency>
-    <price1>225.02</price1>
+    <price1>224.80</price1>
     <tax>20</tax>
     <barcode>4260122890163</barcode>
     <brand>SUN-FIX</brand>
@@ -196,7 +196,7 @@
     <stock>69</stock>
     <details><![CDATA[<h2>SUN-FIX Thread Locker, 50ml, LOCK SF 99-243</h2>]]></details>
     <currency>TL</currency>
-    <price1>681.26</price1>
+    <price1>680.61</price1>
     <tax>20</tax>
     <barcode>4260122890156</barcode>
     <brand>SUN-FIX</brand>
@@ -217,7 +217,7 @@
     <stock>86</stock>
     <details><![CDATA[<h2>SUN-FIX Thread Locker, 10ml, LOCK SF 99-270</h2>]]></details>
     <currency>TL</currency>
-    <price1>225.02</price1>
+    <price1>224.80</price1>
     <tax>20</tax>
     <barcode>4260122890187</barcode>
     <brand>SUN-FIX</brand>
@@ -238,7 +238,7 @@
     <stock>90</stock>
     <details><![CDATA[<h2>SUN-FIX Thread Locker, 10ml, LOCK SF 99-638</h2>]]></details>
     <currency>TL</currency>
-    <price1>225.02</price1>
+    <price1>224.80</price1>
     <tax>20</tax>
     <barcode>4001336030002</barcode>
     <brand>SUN-FIX</brand>
@@ -259,7 +259,7 @@
     <stock>59</stock>
     <details><![CDATA[<h2>SUN-FIX Thread Locker, 50ml, LOCK SF 99-638</h2>]]></details>
     <currency>TL</currency>
-    <price1>681.26</price1>
+    <price1>680.61</price1>
     <tax>20</tax>
     <barcode>4024596015015</barcode>
     <brand>SUN-FIX</brand>
@@ -280,7 +280,7 @@
     <stock>30</stock>
     <details><![CDATA[<h2>SUN-FIX Self-Amalgamating Tape, Isolation Tape, 10m</h2>]]></details>
     <currency>TL</currency>
-    <price1>339.90</price1>
+    <price1>339.57</price1>
     <tax>20</tax>
     <barcode>4016300036096</barcode>
     <brand>SUN-FIX</brand>
@@ -301,7 +301,7 @@
     <stock>66</stock>
     <details><![CDATA[<h2>SUN-FIX SF-91 TFT/LCD Screen Cleaner</h2>]]></details>
     <currency>TL</currency>
-    <price1>237.06</price1>
+    <price1>236.83</price1>
     <tax>20</tax>
     <barcode>4260122898084</barcode>
     <brand>SUN-FIX</brand>
@@ -322,7 +322,7 @@
     <stock>32</stock>
     <details><![CDATA[<h2>TROY 13012-R Spare Battery for T 13012</h2>]]></details>
     <currency>TL</currency>
-    <price1>1203.51</price1>
+    <price1>1202.36</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -343,7 +343,7 @@
     <stock>173</stock>
     <details><![CDATA[<h2>TROY 17056 Universal Sharpener, 96W</h2>]]></details>
     <currency>TL</currency>
-    <price1>1042.00</price1>
+    <price1>1041.00</price1>
     <tax>20</tax>
     <barcode>4260122896905</barcode>
     <brand>KAMPANYA</brand>
@@ -364,7 +364,7 @@
     <stock>176</stock>
     <details><![CDATA[<h2>TROY 17058 Multi Function Grinder and Sharpener</h2>]]></details>
     <currency>TL</currency>
-    <price1>1667.20</price1>
+    <price1>1665.60</price1>
     <tax>20</tax>
     <barcode>4260122899111</barcode>
     <brand>KAMPANYA</brand>
@@ -385,7 +385,7 @@
     <stock>60</stock>
     <details><![CDATA[<h2>TROY 17058-R1 Spare Sharpening Disc</h2>]]></details>
     <currency>TL</currency>
-    <price1>41.94</price1>
+    <price1>41.90</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -406,7 +406,7 @@
     <stock>17</stock>
     <details><![CDATA[<h2>TROY 17058-R2 Spare Sharpening Disc</h2>]]></details>
     <currency>TL</currency>
-    <price1>47.41</price1>
+    <price1>47.37</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -427,7 +427,7 @@
     <stock>5</stock>
     <details><![CDATA[<h2>TROY 17058-R3 Spare Sharpening Disc</h2>]]></details>
     <currency>TL</currency>
-    <price1>167.76</price1>
+    <price1>167.60</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -448,7 +448,7 @@
     <stock>39</stock>
     <details><![CDATA[<h2>TROY 18000 Professional Foam Gun</h2>]]></details>
     <currency>TL</currency>
-    <price1>776.81</price1>
+    <price1>776.07</price1>
     <tax>20</tax>
     <barcode>4260122896844</barcode>
     <brand>TROY</brand>
@@ -469,7 +469,7 @@
     <stock>53</stock>
     <details><![CDATA[<h2>TROY 18001 Professional Foam Gun</h2>]]></details>
     <currency>TL</currency>
-    <price1>811.46</price1>
+    <price1>810.68</price1>
     <tax>20</tax>
     <barcode>4260122898909</barcode>
     <brand>TROY</brand>
@@ -490,7 +490,7 @@
     <stock>100</stock>
     <details><![CDATA[<h2>TROY 18002 Professional Foam Gun</h2>]]></details>
     <currency>TL</currency>
-    <price1>933.63</price1>
+    <price1>932.74</price1>
     <tax>20</tax>
     <barcode>4260167670584</barcode>
     <brand>TROY</brand>
@@ -511,7 +511,7 @@
     <stock>1</stock>
     <details><![CDATA[<h2>TROY 18600 Air Rivet Gun</h2>]]></details>
     <currency>TL</currency>
-    <price1>5288.15</price1>
+    <price1>5283.08</price1>
     <tax>20</tax>
     <barcode>4260122890453</barcode>
     <brand>TROY</brand>
@@ -532,7 +532,7 @@
     <stock>657</stock>
     <details><![CDATA[<h2>TROY 18601 Air Blow Gun</h2>]]></details>
     <currency>TL</currency>
-    <price1>145.88</price1>
+    <price1>145.74</price1>
     <tax>20</tax>
     <barcode>4260122894765</barcode>
     <brand>TROY</brand>
@@ -553,7 +553,7 @@
     <stock>630</stock>
     <details><![CDATA[<h2>TROY 18603 Air Blow Gun, Nozzle 10cm</h2>]]></details>
     <currency>TL</currency>
-    <price1>171.41</price1>
+    <price1>171.24</price1>
     <tax>20</tax>
     <barcode>4260122894758</barcode>
     <brand>TROY</brand>
@@ -571,10 +571,10 @@
     <id>1414</id>
     <code>T 18604</code>
     <label>TROY 18604 Tyre Inflating Gun</label>
-    <stock>237</stock>
+    <stock>236</stock>
     <details><![CDATA[<h2>TROY 18604 Tyre Inflating Gun</h2>]]></details>
     <currency>TL</currency>
-    <price1>437.64</price1>
+    <price1>437.22</price1>
     <tax>20</tax>
     <barcode>4260122894833</barcode>
     <brand>TROY</brand>
@@ -595,7 +595,7 @@
     <stock>421</stock>
     <details><![CDATA[<h2>TROY 18605 Sandblasting Gun</h2>]]></details>
     <currency>TL</currency>
-    <price1>547.05</price1>
+    <price1>546.53</price1>
     <tax>20</tax>
     <barcode>4260122894826</barcode>
     <brand>TROY</brand>
@@ -616,7 +616,7 @@
     <stock>163</stock>
     <details><![CDATA[<h2>TROY 18606 Air Blow Gun, Nozzle 22cm</h2>]]></details>
     <currency>TL</currency>
-    <price1>264.41</price1>
+    <price1>264.15</price1>
     <tax>20</tax>
     <barcode>4260122895007</barcode>
     <brand>TROY</brand>
@@ -637,7 +637,7 @@
     <stock>1035</stock>
     <details><![CDATA[<h2>TROY 18607 Air Hose, 7.5m</h2>]]></details>
     <currency>TL</currency>
-    <price1>211.53</price1>
+    <price1>211.32</price1>
     <tax>20</tax>
     <barcode>4260122894734</barcode>
     <brand>TROY</brand>
@@ -658,7 +658,7 @@
     <stock>907</stock>
     <details><![CDATA[<h2>TROY 18608 Air Hose 7.5 m</h2>]]></details>
     <currency>TL</currency>
-    <price1>238.88</price1>
+    <price1>238.65</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -679,7 +679,7 @@
     <stock>206</stock>
     <details><![CDATA[<h2>TROY 18609 Mini Rötuş Tabancası 0.5mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>610.87</price1>
+    <price1>610.29</price1>
     <tax>20</tax>
     <barcode>4260122899579</barcode>
     <brand>TROY</brand>
@@ -700,7 +700,7 @@
     <stock>1</stock>
     <details><![CDATA[<h2>TROY 18612 Combined Filter+Regulator 1/2(N)PT</h2>]]></details>
     <currency>TL</currency>
-    <price1>1203.51</price1>
+    <price1>1202.36</price1>
     <tax>20</tax>
     <barcode>4260122894680</barcode>
     <brand>TROY</brand>
@@ -721,7 +721,7 @@
     <stock>374</stock>
     <details><![CDATA[<h2>TROY 18614 Combined Filter+Regulator 1/4(N)PT</h2>]]></details>
     <currency>TL</currency>
-    <price1>1203.51</price1>
+    <price1>1202.36</price1>
     <tax>20</tax>
     <barcode>4260122894697</barcode>
     <brand>TROY</brand>
@@ -742,7 +742,7 @@
     <stock>737</stock>
     <details><![CDATA[<h2>TROY 18615 Air Hose, 15m</h2>]]></details>
     <currency>TL</currency>
-    <price1>311.82</price1>
+    <price1>311.52</price1>
     <tax>20</tax>
     <barcode>4260122894727</barcode>
     <brand>TROY</brand>
@@ -763,7 +763,7 @@
     <stock>861</stock>
     <details><![CDATA[<h2>TROY 18616 PU Air Hose 15 m</h2>]]></details>
     <currency>TL</currency>
-    <price1>361.05</price1>
+    <price1>360.71</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -784,7 +784,7 @@
     <stock>91</stock>
     <details><![CDATA[<h2>TROY 18619 Profesyonel Boya Tabancası (1.8mm)</h2>]]></details>
     <currency>TL</currency>
-    <price1>1907.38</price1>
+    <price1>1905.55</price1>
     <tax>20</tax>
     <barcode>4260122894673</barcode>
     <brand>TROY</brand>
@@ -805,7 +805,7 @@
     <stock>280</stock>
     <details><![CDATA[<h2>TROY 18620 Mini Boya Tabancası (1.0mm)</h2>]]></details>
     <currency>TL</currency>
-    <price1>842.46</price1>
+    <price1>841.65</price1>
     <tax>20</tax>
     <barcode>4260122894802</barcode>
     <brand>TROY</brand>
@@ -826,7 +826,7 @@
     <stock>167</stock>
     <details><![CDATA[<h2>TROY 18622 Combined Filter+Regulator+Lubricator 1/2(N)PT</h2>]]></details>
     <currency>TL</currency>
-    <price1>2005.85</price1>
+    <price1>2003.93</price1>
     <tax>20</tax>
     <barcode>4260122894703</barcode>
     <brand>TROY</brand>
@@ -847,7 +847,7 @@
     <stock>21</stock>
     <details><![CDATA[<h2>TROY 18624 Combined Filter+Regulator+Lubricator 1/4(N)PT</h2>]]></details>
     <currency>TL</currency>
-    <price1>2005.85</price1>
+    <price1>2003.93</price1>
     <tax>20</tax>
     <barcode>4260122894710</barcode>
     <brand>TROY</brand>
@@ -868,7 +868,7 @@
     <stock>48</stock>
     <details><![CDATA[<h2>TROY 18625 Spare Nozzle Set, 1.4mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>463.17</price1>
+    <price1>462.72</price1>
     <tax>20</tax>
     <barcode>4260122894666</barcode>
     <brand>TROY</brand>
@@ -889,7 +889,7 @@
     <stock>13</stock>
     <details><![CDATA[<h2>TROY 18626 Sandblasting Gun</h2>]]></details>
     <currency>TL</currency>
-    <price1>601.76</price1>
+    <price1>601.18</price1>
     <tax>20</tax>
     <barcode>4260122894635</barcode>
     <brand>TROY</brand>
@@ -910,7 +910,7 @@
     <stock>286</stock>
     <details><![CDATA[<h2>TROY 18627 Spare Nozzle Set, 1.7mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>501.46</price1>
+    <price1>500.98</price1>
     <tax>20</tax>
     <barcode>4260122897902</barcode>
     <brand>TROY</brand>
@@ -931,7 +931,7 @@
     <stock>214</stock>
     <details><![CDATA[<h2>TROY 18640 Professional Spray Gun, 1.4mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>1422.33</price1>
+    <price1>1420.97</price1>
     <tax>20</tax>
     <barcode>4260122894840</barcode>
     <brand>TROY</brand>
@@ -952,7 +952,7 @@
     <stock>68</stock>
     <details><![CDATA[<h2>TROY 18641 Spare Nozzle Set, 1.4mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>463.17</price1>
+    <price1>462.72</price1>
     <tax>20</tax>
     <barcode>4260122894857</barcode>
     <brand>TROY</brand>
@@ -973,7 +973,7 @@
     <stock>6</stock>
     <details><![CDATA[<h2>TROY 18642 Spare Nozzle Set, 1.6mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>463.17</price1>
+    <price1>462.72</price1>
     <tax>20</tax>
     <barcode>4260122894864</barcode>
     <brand>TROY</brand>
@@ -994,7 +994,7 @@
     <stock>6</stock>
     <details><![CDATA[<h2>TROY 18643 Spare Nozzle Set, 1.8mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>463.17</price1>
+    <price1>462.72</price1>
     <tax>20</tax>
     <barcode>4260122898336</barcode>
     <brand>TROY</brand>
@@ -1015,7 +1015,7 @@
     <stock>114</stock>
     <details><![CDATA[<h2>TROY 18644 Spare Nozzle Set, 1.7mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>463.17</price1>
+    <price1>462.72</price1>
     <tax>20</tax>
     <barcode>4260167670103</barcode>
     <brand>TROY</brand>
@@ -1036,7 +1036,7 @@
     <stock>154</stock>
     <details><![CDATA[<h2>TROY 18648 Professional Spray Gun, 1.8mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>1367.63</price1>
+    <price1>1366.31</price1>
     <tax>20</tax>
     <barcode>4260122894444</barcode>
     <brand>TROY</brand>
@@ -1057,7 +1057,7 @@
     <stock>324</stock>
     <details><![CDATA[<h2>TROY 18652 Regulator</h2>]]></details>
     <currency>TL</currency>
-    <price1>91.18</price1>
+    <price1>91.09</price1>
     <tax>20</tax>
     <barcode>4260122894871</barcode>
     <brand>TROY</brand>
@@ -1078,7 +1078,7 @@
     <stock>449</stock>
     <details><![CDATA[<h2>TROY 18660 Sandblasting Gun</h2>]]></details>
     <currency>TL</currency>
-    <price1>455.88</price1>
+    <price1>455.44</price1>
     <tax>20</tax>
     <barcode>4260122894741</barcode>
     <brand>TROY</brand>
@@ -1099,7 +1099,7 @@
     <stock>278</stock>
     <details><![CDATA[<h2>TROY 18670 Gravity Feed Spray Gun, 1.5mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>725.75</price1>
+    <price1>725.06</price1>
     <tax>20</tax>
     <barcode>4260122894772</barcode>
     <brand>TROY</brand>
@@ -1120,7 +1120,7 @@
     <stock>194</stock>
     <details><![CDATA[<h2>TROY 18671 Suction Feed Spray Gun, 1.5mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>815.10</price1>
+    <price1>814.32</price1>
     <tax>20</tax>
     <barcode>4260122894789</barcode>
     <brand>TROY</brand>
@@ -1141,7 +1141,7 @@
     <stock>159</stock>
     <details><![CDATA[<h2>TROY 18673 Gravity Feed Spray Gun, 2.5mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>718.46</price1>
+    <price1>717.77</price1>
     <tax>20</tax>
     <barcode>4260122899906</barcode>
     <brand>TROY</brand>
@@ -1162,7 +1162,7 @@
     <stock>94</stock>
     <details><![CDATA[<h2>TROY 18678 Suction Feed Spray Gun, 1.8mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>838.81</price1>
+    <price1>838.01</price1>
     <tax>20</tax>
     <barcode>4260122895892</barcode>
     <brand>TROY</brand>
@@ -1183,7 +1183,7 @@
     <stock>71</stock>
     <details><![CDATA[<h2>TROY 18690 Portable Electric Paint Spray Gun, 800W</h2>]]></details>
     <currency>TL</currency>
-    <price1>2115.26</price1>
+    <price1>2113.23</price1>
     <tax>20</tax>
     <barcode>4260122899692</barcode>
     <brand>TROY</brand>
@@ -1204,7 +1204,7 @@
     <stock>11</stock>
     <details><![CDATA[<h2>TROY 19130 High Pressure Washer, 130Bar</h2>]]></details>
     <currency>TL</currency>
-    <price1>4011.70</price1>
+    <price1>4007.85</price1>
     <tax>20</tax>
     <barcode>4260122896998</barcode>
     <brand>TROY</brand>
@@ -1225,7 +1225,7 @@
     <stock>177</stock>
     <details><![CDATA[<h2>TROY 19150-R4 Basınçlı Yıkama Makinası - Hortum</h2>]]></details>
     <currency>TL</currency>
-    <price1>583.52</price1>
+    <price1>582.96</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -1246,7 +1246,7 @@
     <stock>21</stock>
     <details><![CDATA[<h2>TROY 19700 Electric Winch</h2>]]></details>
     <currency>TL</currency>
-    <price1>5105.80</price1>
+    <price1>5100.90</price1>
     <tax>20</tax>
     <barcode>4260122893911</barcode>
     <brand>TROY</brand>
@@ -1267,7 +1267,7 @@
     <stock>74</stock>
     <details><![CDATA[<h2>TROY 19902 Koyun Kırkma Makinası, 400W</h2>]]></details>
     <currency>TL</currency>
-    <price1>6090.49</price1>
+    <price1>6084.65</price1>
     <tax>10</tax>
     <barcode>4260167671284</barcode>
     <brand>TROY</brand>
@@ -1288,7 +1288,7 @@
     <stock>76</stock>
     <details><![CDATA[<h2>TROY 19902-R1 Koyun Kırkma Makinası Yedek Bıçağı</h2>]]></details>
     <currency>TL</currency>
-    <price1>984.69</price1>
+    <price1>983.74</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -1309,7 +1309,7 @@
     <stock>3</stock>
     <details><![CDATA[<h2>TROY 19902-R2 Koyun Kırkma Makinası, Rotor</h2>]]></details>
     <currency>TL</currency>
-    <price1>984.69</price1>
+    <price1>983.74</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -1330,7 +1330,7 @@
     <stock>28</stock>
     <details><![CDATA[<h2>TROY 19903 Akülü Koyun Kırkma Makinası, 14.4V, 45W</h2>]]></details>
     <currency>TL</currency>
-    <price1>9008.09</price1>
+    <price1>8999.45</price1>
     <tax>10</tax>
     <barcode>4260167671505</barcode>
     <brand>TROY</brand>
@@ -1351,7 +1351,7 @@
     <stock>2</stock>
     <details><![CDATA[<h2>TROY 19903-R Akülü Koyun Kırkma Makinası, Yedek Batarya</h2>]]></details>
     <currency>TL</currency>
-    <price1>1261.86</price1>
+    <price1>1260.65</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -1372,7 +1372,7 @@
     <stock>9</stock>
     <details><![CDATA[<h2>TROY 19903-R1 Akülü Koyun Kırkma Makinası, Şarj Cihazı</h2>]]></details>
     <currency>TL</currency>
-    <price1>279.00</price1>
+    <price1>278.73</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -1393,7 +1393,7 @@
     <stock>98</stock>
     <details><![CDATA[<h2>TROY 19904 At-İnek Kırkma Makinası, 200W</h2>]]></details>
     <currency>TL</currency>
-    <price1>5835.20</price1>
+    <price1>5829.60</price1>
     <tax>10</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -1414,7 +1414,7 @@
     <stock>12</stock>
     <details><![CDATA[<h2>TROY 19904-R1 Spare Horse Clipper Blade, 1mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>619.99</price1>
+    <price1>619.40</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -1435,7 +1435,7 @@
     <stock>25</stock>
     <details><![CDATA[<h2>TROY 19904-R2 Spare Horse Clipper Blade, 3mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>619.99</price1>
+    <price1>619.40</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -1456,7 +1456,7 @@
     <stock>590</stock>
     <details><![CDATA[<h2>TROY 27220 Fiberglas Saplı Nacak (600gr)</h2>]]></details>
     <currency>TL</currency>
-    <price1>444.93</price1>
+    <price1>444.51</price1>
     <tax>20</tax>
     <barcode>4260122893508</barcode>
     <brand>TROY</brand>
@@ -1477,7 +1477,7 @@
     <stock>27</stock>
     <details><![CDATA[<h2>TROY 2005 Air Texture Hopper Gun</h2>]]></details>
     <currency>TL</currency>
-    <price1>1695.85</price1>
+    <price1>1694.23</price1>
     <tax>20</tax>
     <barcode>4260122893041</barcode>
     <brand>TROY</brand>
@@ -1498,7 +1498,7 @@
     <stock>422</stock>
     <details><![CDATA[<h2>TROY 2006 Humidity Filter for Air Tools</h2>]]></details>
     <currency>TL</currency>
-    <price1>217.00</price1>
+    <price1>216.79</price1>
     <tax>20</tax>
     <barcode>4260167670690</barcode>
     <brand>TROY</brand>
@@ -1519,7 +1519,7 @@
     <stock>1813</stock>
     <details><![CDATA[<h2>TROY 2009 Spare Paint Cup</h2>]]></details>
     <currency>TL</currency>
-    <price1>131.29</price1>
+    <price1>131.17</price1>
     <tax>20</tax>
     <barcode>4260122898510</barcode>
     <brand>TROY</brand>
@@ -1540,7 +1540,7 @@
     <stock>259</stock>
     <details><![CDATA[<h2>TROY 2011 Regulator</h2>]]></details>
     <currency>TL</currency>
-    <price1>204.23</price1>
+    <price1>204.04</price1>
     <tax>20</tax>
     <barcode>4260122898763</barcode>
     <brand>TROY</brand>
@@ -1561,7 +1561,7 @@
     <stock>220</stock>
     <details><![CDATA[<h2>TROY 21000 Pipe Wrench Bent Nose, 1”</h2>]]></details>
     <currency>TL</currency>
-    <price1>990.16</price1>
+    <price1>989.21</price1>
     <tax>20</tax>
     <barcode>4260122892877</barcode>
     <brand>TROY</brand>
@@ -1582,7 +1582,7 @@
     <stock>37</stock>
     <details><![CDATA[<h2>TROY 21001 Pipe Wrench Bent Nose, 1,5”</h2>]]></details>
     <currency>TL</currency>
-    <price1>1768.80</price1>
+    <price1>1767.10</price1>
     <tax>20</tax>
     <barcode>4260122892884</barcode>
     <brand>TROY</brand>
@@ -1603,7 +1603,7 @@
     <stock>43</stock>
     <details><![CDATA[<h2>TROY 21002 Pipe Wrench Bent Nose, 2”</h2>]]></details>
     <currency>TL</currency>
-    <price1>2552.90</price1>
+    <price1>2550.45</price1>
     <tax>20</tax>
     <barcode>4260122892891</barcode>
     <brand>TROY</brand>
@@ -1624,7 +1624,7 @@
     <stock>232</stock>
     <details><![CDATA[<h2>TROY 21006 Combination Plier, 160mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>328.23</price1>
+    <price1>327.91</price1>
     <tax>20</tax>
     <barcode>4260122893836</barcode>
     <brand>TROY</brand>
@@ -1645,7 +1645,7 @@
     <stock>294</stock>
     <details><![CDATA[<h2>TROY 21007 Combination Plier, 180mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>346.47</price1>
+    <price1>346.13</price1>
     <tax>20</tax>
     <barcode>4260122890521</barcode>
     <brand>TROY</brand>
@@ -1666,7 +1666,7 @@
     <stock>235</stock>
     <details><![CDATA[<h2>TROY 21008 Combination Plier, 200mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>437.64</price1>
+    <price1>437.22</price1>
     <tax>20</tax>
     <barcode>4260122890538</barcode>
     <brand>TROY</brand>
@@ -1687,7 +1687,7 @@
     <stock>206</stock>
     <details><![CDATA[<h2>TROY 21009 Water Pump Plier</h2>]]></details>
     <currency>TL</currency>
-    <price1>601.76</price1>
+    <price1>601.18</price1>
     <tax>20</tax>
     <barcode>4260122890620</barcode>
     <brand>TROY</brand>
@@ -1708,7 +1708,7 @@
     <stock>107</stock>
     <details><![CDATA[<h2>TROY 21014 Stripping Plier, 160mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>273.53</price1>
+    <price1>273.26</price1>
     <tax>20</tax>
     <barcode>4260122890613</barcode>
     <brand>TROY</brand>
@@ -1729,7 +1729,7 @@
     <stock>147</stock>
     <details><![CDATA[<h2>TROY 21015 Pipe Wrench - Swedish Type, 1.5”</h2>]]></details>
     <currency>TL</currency>
-    <price1>1531.74</price1>
+    <price1>1530.27</price1>
     <tax>20</tax>
     <barcode>4260122895915</barcode>
     <brand>TROY</brand>
@@ -1750,7 +1750,7 @@
     <stock>224</stock>
     <details><![CDATA[<h2>TROY 21016 Diagonal Cutter, 160mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>289.94</price1>
+    <price1>289.66</price1>
     <tax>20</tax>
     <barcode>4260122890545</barcode>
     <brand>TROY</brand>
@@ -1771,7 +1771,7 @@
     <stock>18</stock>
     <details><![CDATA[<h2>TROY 21017 Diagonal Cutter, 180mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>346.47</price1>
+    <price1>346.13</price1>
     <tax>20</tax>
     <barcode>4260122890552</barcode>
     <brand>TROY</brand>
@@ -1792,7 +1792,7 @@
     <stock>354</stock>
     <details><![CDATA[<h2>TROY 21019 End Cutting Nipper, 160mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>237.06</price1>
+    <price1>236.83</price1>
     <tax>20</tax>
     <barcode>4260122890606</barcode>
     <brand>TROY</brand>
@@ -1813,7 +1813,7 @@
     <stock>124</stock>
     <details><![CDATA[<h2>TROY 21020 Maşalı Boru Anahtarı - İsveç Modeli  (2”)</h2>]]></details>
     <currency>TL</currency>
-    <price1>3063.48</price1>
+    <price1>3060.54</price1>
     <tax>20</tax>
     <barcode>4260122895922</barcode>
     <brand>TROY</brand>
@@ -1834,7 +1834,7 @@
     <stock>576</stock>
     <details><![CDATA[<h2>TROY 21026 Straight-Nose Plier, 160mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>273.53</price1>
+    <price1>273.26</price1>
     <tax>20</tax>
     <barcode>4260122890569</barcode>
     <brand>TROY</brand>
@@ -1855,7 +1855,7 @@
     <stock>158</stock>
     <details><![CDATA[<h2>TROY 21028 Straight-Nose Plier, 180mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>297.23</price1>
+    <price1>296.95</price1>
     <tax>20</tax>
     <barcode>4260122890576</barcode>
     <brand>TROY</brand>
@@ -1873,10 +1873,10 @@
     <id>926</id>
     <code>T 21036</code>
     <label>TROY 21036 Bent Nose Plier, 160mm</label>
-    <stock>686</stock>
+    <stock>684</stock>
     <details><![CDATA[<h2>TROY 21036 Bent Nose Plier, 160mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>279.00</price1>
+    <price1>278.73</price1>
     <tax>20</tax>
     <barcode>4260122890583</barcode>
     <brand>TROY</brand>
@@ -1897,7 +1897,7 @@
     <stock>110</stock>
     <details><![CDATA[<h2>TROY 21040 Tower Pincer, 250mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>346.47</price1>
+    <price1>346.13</price1>
     <tax>20</tax>
     <barcode>4260122890651</barcode>
     <brand>TROY</brand>
@@ -1918,7 +1918,7 @@
     <stock>677</stock>
     <details><![CDATA[<h2>TROY 21041 Tower Pincer, 280mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>373.82</price1>
+    <price1>373.46</price1>
     <tax>20</tax>
     <barcode>4260122894314</barcode>
     <brand>TROY</brand>
@@ -1939,7 +1939,7 @@
     <stock>1398</stock>
     <details><![CDATA[<h2>TROY 21050 Electricians Diagonal Plier, 115mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>165.94</price1>
+    <price1>165.78</price1>
     <tax>20</tax>
     <barcode>4260122890668</barcode>
     <brand>TROY</brand>
@@ -1960,7 +1960,7 @@
     <stock>494</stock>
     <details><![CDATA[<h2>TROY 21051 Electricians End Cutting Nipper, 115mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>165.94</price1>
+    <price1>165.78</price1>
     <tax>20</tax>
     <barcode>4260122890675</barcode>
     <brand>TROY</brand>
@@ -1981,7 +1981,7 @@
     <stock>1218</stock>
     <details><![CDATA[<h2>TROY 21052 Electricians Plier, 115mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>165.94</price1>
+    <price1>165.78</price1>
     <tax>20</tax>
     <barcode>4260122890682</barcode>
     <brand>TROY</brand>
@@ -2002,7 +2002,7 @@
     <stock>917</stock>
     <details><![CDATA[<h2>TROY 21053 Electricians Straight Plier, 130mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>165.94</price1>
+    <price1>165.78</price1>
     <tax>20</tax>
     <barcode>4260122890699</barcode>
     <brand>TROY</brand>
@@ -2023,7 +2023,7 @@
     <stock>335</stock>
     <details><![CDATA[<h2>TROY 21054 Electricians Bent-Nose Plier, 120mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>165.94</price1>
+    <price1>165.78</price1>
     <tax>20</tax>
     <barcode>4260122890705</barcode>
     <brand>TROY</brand>
@@ -2044,7 +2044,7 @@
     <stock>44</stock>
     <details><![CDATA[<h2>TROY 21055 Elektronikçi Yuvarlak Uçlu Kargaburun (130mm)</h2>]]></details>
     <currency>TL</currency>
-    <price1>165.94</price1>
+    <price1>165.78</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -2065,7 +2065,7 @@
     <stock>459</stock>
     <details><![CDATA[<h2>TROY 21090 Dual Head Combination+Long Nose Plier</h2>]]></details>
     <currency>TL</currency>
-    <price1>510.58</price1>
+    <price1>510.09</price1>
     <tax>20</tax>
     <barcode>4260122890811</barcode>
     <brand>TROY</brand>
@@ -2086,7 +2086,7 @@
     <stock>143</stock>
     <details><![CDATA[<h2>TROY 21100 Aviation Tin Snip, Right</h2>]]></details>
     <currency>TL</currency>
-    <price1>510.58</price1>
+    <price1>510.09</price1>
     <tax>20</tax>
     <barcode>4260122890798</barcode>
     <brand>TROY</brand>
@@ -2107,7 +2107,7 @@
     <stock>216</stock>
     <details><![CDATA[<h2>TROY 21101 Aviation Tin Snip, Straight</h2>]]></details>
     <currency>TL</currency>
-    <price1>510.58</price1>
+    <price1>510.09</price1>
     <tax>20</tax>
     <barcode>4260122894482</barcode>
     <brand>TROY</brand>
@@ -2128,7 +2128,7 @@
     <stock>96</stock>
     <details><![CDATA[<h2>TROY 21102 Aviation Tin Snip, Left</h2>]]></details>
     <currency>TL</currency>
-    <price1>510.58</price1>
+    <price1>510.09</price1>
     <tax>20</tax>
     <barcode>4260122890804</barcode>
     <brand>TROY</brand>
@@ -2149,7 +2149,7 @@
     <stock>61</stock>
     <details><![CDATA[<h2>TROY 21110 Tin Snips, Heavy Duty</h2>]]></details>
     <currency>TL</currency>
-    <price1>667.40</price1>
+    <price1>666.76</price1>
     <tax>20</tax>
     <barcode>4260122893058</barcode>
     <brand>TROY</brand>
@@ -2170,7 +2170,7 @@
     <stock>2633</stock>
     <details><![CDATA[<h2>TROY 21120 Glass Cutter</h2>]]></details>
     <currency>TL</currency>
-    <price1>100.29</price1>
+    <price1>100.20</price1>
     <tax>20</tax>
     <barcode>4260122896752</barcode>
     <brand>TROY</brand>
@@ -2191,7 +2191,7 @@
     <stock>593</stock>
     <details><![CDATA[<h2>TROY 21170 Riveting Gun</h2>]]></details>
     <currency>TL</currency>
-    <price1>556.17</price1>
+    <price1>555.63</price1>
     <tax>20</tax>
     <barcode>4260122890828</barcode>
     <brand>TROY</brand>
@@ -2212,7 +2212,7 @@
     <stock>275</stock>
     <details><![CDATA[<h2>TROY 21171 Long Arm Riveter</h2>]]></details>
     <currency>TL</currency>
-    <price1>1677.62</price1>
+    <price1>1676.01</price1>
     <tax>20</tax>
     <barcode>4260122890842</barcode>
     <brand>TROY</brand>
@@ -2233,7 +2233,7 @@
     <stock>70</stock>
     <details><![CDATA[<h2>TROY 21235 Pipe Wrench, 350mm / Ø50mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>1531.74</price1>
+    <price1>1530.27</price1>
     <tax>20</tax>
     <barcode>4260122892709</barcode>
     <brand>TROY</brand>
@@ -2254,7 +2254,7 @@
     <stock>104</stock>
     <details><![CDATA[<h2>TROY 21246 Quick Adjustable Pipe Wrench, 300mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>1167.04</price1>
+    <price1>1165.92</price1>
     <tax>20</tax>
     <barcode>4260122897520</barcode>
     <brand>TROY</brand>
@@ -2275,7 +2275,7 @@
     <stock>49</stock>
     <details><![CDATA[<h2>TROY 21308 Bolt Cutter, 200mm/Ø2-4mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>346.47</price1>
+    <price1>346.13</price1>
     <tax>20</tax>
     <barcode>4260122892723</barcode>
     <brand>TROY</brand>
@@ -2296,7 +2296,7 @@
     <stock>24</stock>
     <details><![CDATA[<h2>TROY 21310 Bolt Cutter, 1050mm/Ø19mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>5288.15</price1>
+    <price1>5283.08</price1>
     <tax>20</tax>
     <barcode>4260122892785</barcode>
     <brand>TROY</brand>
@@ -2317,7 +2317,7 @@
     <stock>2</stock>
     <details><![CDATA[<h2>TROY 21411 Steel Vice, 110mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>2680.55</price1>
+    <price1>2677.97</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -2338,7 +2338,7 @@
     <stock>7</stock>
     <details><![CDATA[<h2>TROY 21508 Open-End Spanner Set - 12Pcs, 6-22mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>1549.98</price1>
+    <price1>1548.49</price1>
     <tax>20</tax>
     <barcode>4260122897353</barcode>
     <brand>TROY</brand>
@@ -2359,7 +2359,7 @@
     <stock>7</stock>
     <details><![CDATA[<h2>TROY 21512 Combination Spanner Set - 12Pcs, 6-22mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>1787.03</price1>
+    <price1>1785.31</price1>
     <tax>20</tax>
     <barcode>4260167670553</barcode>
     <brand>TROY</brand>
@@ -2380,7 +2380,7 @@
     <stock>16</stock>
     <details><![CDATA[<h2>TROY 21525 Combination Spanner Set - 25Pcs, 6-32mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>6199.90</price1>
+    <price1>6193.95</price1>
     <tax>20</tax>
     <barcode>4260167670560</barcode>
     <brand>TROY</brand>
@@ -2401,7 +2401,7 @@
     <stock>1904</stock>
     <details><![CDATA[<h2>TROY 21600 Profesyonel Maket Bıçağı (100x18mm)</h2>]]></details>
     <currency>TL</currency>
-    <price1>160.47</price1>
+    <price1>160.31</price1>
     <tax>20</tax>
     <barcode>4260122898398</barcode>
     <brand>TROY</brand>
@@ -2419,10 +2419,10 @@
     <id>1964</id>
     <code>T 21602</code>
     <label>TROY 21602 Mini Box Cutter, 80x9mm</label>
-    <stock>1211</stock>
+    <stock>1208</stock>
     <details><![CDATA[<h2>TROY 21602 Mini Box Cutter, 80x9mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>76.59</price1>
+    <price1>76.51</price1>
     <tax>20</tax>
     <barcode>4260122898411</barcode>
     <brand>TROY</brand>
@@ -2440,10 +2440,10 @@
     <id>360</id>
     <code>T 21603</code>
     <label>TROY 21603 Professional Box Cutter, 100x18mm</label>
-    <stock>639</stock>
+    <stock>637</stock>
     <details><![CDATA[<h2>TROY 21603 Professional Box Cutter, 100x18mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>153.17</price1>
+    <price1>153.03</price1>
     <tax>20</tax>
     <barcode>4260122897810</barcode>
     <brand>TROY</brand>
@@ -2464,7 +2464,7 @@
     <stock>730</stock>
     <details><![CDATA[<h2>TROY 21604 Hobby Knife Set, 14 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>257.11</price1>
+    <price1>256.87</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -2485,7 +2485,7 @@
     <stock>258</stock>
     <details><![CDATA[<h2>TROY 21605 Auto Retractable Utility Knife</h2>]]></details>
     <currency>TL</currency>
-    <price1>280.82</price1>
+    <price1>280.55</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -2506,7 +2506,7 @@
     <stock>366</stock>
     <details><![CDATA[<h2>TROY 21606 Auto Retractable Utility Knife</h2>]]></details>
     <currency>TL</currency>
-    <price1>231.58</price1>
+    <price1>231.36</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -2527,7 +2527,7 @@
     <stock>450</stock>
     <details><![CDATA[<h2>TROY 21607 Paint Scraper with 2 Spare Blades</h2>]]></details>
     <currency>TL</currency>
-    <price1>89.35</price1>
+    <price1>89.27</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -2548,7 +2548,7 @@
     <stock>244</stock>
     <details><![CDATA[<h2>TROY 21608 Auto Retractable Utility Knife</h2>]]></details>
     <currency>TL</currency>
-    <price1>337.35</price1>
+    <price1>337.02</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -2569,7 +2569,7 @@
     <stock>4327</stock>
     <details><![CDATA[<h2>TROY 21609 Boxcutter Spare Blades, 100x18mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>47.41</price1>
+    <price1>47.37</price1>
     <tax>20</tax>
     <barcode>4260122895809</barcode>
     <brand>TROY</brand>
@@ -2590,7 +2590,7 @@
     <stock>3796</stock>
     <details><![CDATA[<h2>TROY 21610 Boxcutter Spare Blades, 80x9mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>29.18</price1>
+    <price1>29.15</price1>
     <tax>20</tax>
     <barcode>4260122897803</barcode>
     <brand>TROY</brand>
@@ -2611,7 +2611,7 @@
     <stock>74</stock>
     <details><![CDATA[<h2>TROY 21700 Ratchet Spanner Set with Swivel Heads, 5 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>1276.45</price1>
+    <price1>1275.22</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -2632,7 +2632,7 @@
     <stock>521</stock>
     <details><![CDATA[<h2>TROY 21710 Combination Wrench with Ratchet, 10mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>155.00</price1>
+    <price1>154.85</price1>
     <tax>20</tax>
     <barcode>4260167670805</barcode>
     <brand>TROY</brand>
@@ -2653,7 +2653,7 @@
     <stock>423</stock>
     <details><![CDATA[<h2>TROY 21712 Combination Wrench with Ratchet, 12mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>167.76</price1>
+    <price1>167.60</price1>
     <tax>20</tax>
     <barcode>4260167670812</barcode>
     <brand>TROY</brand>
@@ -2674,7 +2674,7 @@
     <stock>799</stock>
     <details><![CDATA[<h2>TROY 21713 Combination Wrench with Ratchet, 13mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>180.53</price1>
+    <price1>180.35</price1>
     <tax>20</tax>
     <barcode>4260167670829</barcode>
     <brand>TROY</brand>
@@ -2695,7 +2695,7 @@
     <stock>564</stock>
     <details><![CDATA[<h2>TROY 21714 Combination Wrench with Ratchet, 14mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>204.23</price1>
+    <price1>204.04</price1>
     <tax>20</tax>
     <barcode>4260167670836</barcode>
     <brand>TROY</brand>
@@ -2716,7 +2716,7 @@
     <stock>581</stock>
     <details><![CDATA[<h2>TROY 21717 Combination Wrench with Ratchet, 17mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>299.05</price1>
+    <price1>298.77</price1>
     <tax>20</tax>
     <barcode>4260167670843</barcode>
     <brand>TROY</brand>
@@ -2737,7 +2737,7 @@
     <stock>636</stock>
     <details><![CDATA[<h2>TROY 21719 Combination Wrench with Ratchet, 19mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>350.11</price1>
+    <price1>349.78</price1>
     <tax>20</tax>
     <barcode>4260167670850</barcode>
     <brand>TROY</brand>
@@ -2758,7 +2758,7 @@
     <stock>295</stock>
     <details><![CDATA[<h2>TROY 21801 Drill Press Locking Clamp, 230mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>437.64</price1>
+    <price1>437.22</price1>
     <tax>20</tax>
     <barcode>4260167671406</barcode>
     <brand>TROY</brand>
@@ -2779,7 +2779,7 @@
     <stock>6</stock>
     <details><![CDATA[<h2>TROY 21806 Combination Plier 1000V VDE, 160mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>474.11</price1>
+    <price1>473.66</price1>
     <tax>20</tax>
     <barcode>4260122895502</barcode>
     <brand>TROY</brand>
@@ -2800,7 +2800,7 @@
     <stock>18</stock>
     <details><![CDATA[<h2>TROY 21807 Combination Plier 1000V VDE, 180mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>552.52</price1>
+    <price1>551.99</price1>
     <tax>20</tax>
     <barcode>4260122895519</barcode>
     <brand>TROY</brand>
@@ -2821,7 +2821,7 @@
     <stock>9</stock>
     <details><![CDATA[<h2>TROY 21829 Cable Cutter 1000V VDE, 160mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>437.64</price1>
+    <price1>437.22</price1>
     <tax>20</tax>
     <barcode>4260122899920</barcode>
     <brand>TROY</brand>
@@ -2842,7 +2842,7 @@
     <stock>1585</stock>
     <details><![CDATA[<h2>TROY 22002 Replaceable Bit Screwdriver</h2>]]></details>
     <currency>TL</currency>
-    <price1>164.12</price1>
+    <price1>163.96</price1>
     <tax>20</tax>
     <barcode>4260122893157</barcode>
     <brand>TROY</brand>
@@ -2863,7 +2863,7 @@
     <stock>613</stock>
     <details><![CDATA[<h2>TROY 22003 Reversible Blade Screwdriver</h2>]]></details>
     <currency>TL</currency>
-    <price1>114.88</price1>
+    <price1>114.77</price1>
     <tax>20</tax>
     <barcode>4260122893782</barcode>
     <brand>TROY</brand>
@@ -2884,7 +2884,7 @@
     <stock>2590</stock>
     <details><![CDATA[<h2>TROY 22005 Tornavida Bits Uç Tutucu</h2>]]></details>
     <currency>TL</currency>
-    <price1>173.23</price1>
+    <price1>173.07</price1>
     <tax>20</tax>
     <barcode>4260122898107</barcode>
     <brand>TROY</brand>
@@ -2905,7 +2905,7 @@
     <stock>550</stock>
     <details><![CDATA[<h2>TROY 22006 Stubby Ratchet Bits Set</h2>]]></details>
     <currency>TL</currency>
-    <price1>246.17</price1>
+    <price1>245.94</price1>
     <tax>20</tax>
     <barcode>4260167670706</barcode>
     <brand>TROY</brand>
@@ -2926,7 +2926,7 @@
     <stock>323</stock>
     <details><![CDATA[<h2>TROY 22101 Screwdriver - Slotted, 6,3x100mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>63.82</price1>
+    <price1>63.76</price1>
     <tax>20</tax>
     <barcode>4260122890880</barcode>
     <brand>TROY</brand>
@@ -2947,7 +2947,7 @@
     <stock>124</stock>
     <details><![CDATA[<h2>TROY 22103 Screwdriver - Slotted, 8,0x200mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>105.76</price1>
+    <price1>105.66</price1>
     <tax>20</tax>
     <barcode>4260122890903</barcode>
     <brand>TROY</brand>
@@ -2968,7 +2968,7 @@
     <stock>349</stock>
     <details><![CDATA[<h2>TROY 22106 Screwdriver - Philips, PH3x100mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>91.18</price1>
+    <price1>91.09</price1>
     <tax>20</tax>
     <barcode>4260122890934</barcode>
     <brand>TROY</brand>
@@ -2989,7 +2989,7 @@
     <stock>30</stock>
     <details><![CDATA[<h2>TROY 22121 Electrician&#x27;s Screwdriver - Slotted, 4,0x 100mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>45.59</price1>
+    <price1>45.54</price1>
     <tax>20</tax>
     <barcode>4260122891214</barcode>
     <brand>TROY</brand>
@@ -3010,7 +3010,7 @@
     <stock>31</stock>
     <details><![CDATA[<h2>TROY 22122 Electrician&#x27;s Screwdriver - Slotted, 5,5x 125mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>58.35</price1>
+    <price1>58.30</price1>
     <tax>20</tax>
     <barcode>4260122891221</barcode>
     <brand>TROY</brand>
@@ -3031,7 +3031,7 @@
     <stock>18</stock>
     <details><![CDATA[<h2>TROY 22130 Strike-Through Screwdriver - Slotted, 5,0x75mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>49.23</price1>
+    <price1>49.19</price1>
     <tax>20</tax>
     <barcode>4260122891276</barcode>
     <brand>TROY</brand>
@@ -3052,7 +3052,7 @@
     <stock>53</stock>
     <details><![CDATA[<h2>TROY 22131 Strike-Through Screwdriver - Slotted, 6,0x100mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>56.53</price1>
+    <price1>56.47</price1>
     <tax>20</tax>
     <barcode>4260122891283</barcode>
     <brand>TROY</brand>
@@ -3073,7 +3073,7 @@
     <stock>108</stock>
     <details><![CDATA[<h2>TROY 22201 Cr-V Bits Set, PH1x25mm, 24 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>52.10</price1>
+    <price1>52.05</price1>
     <tax>20</tax>
     <barcode>4260122891344</barcode>
     <brand>KAMPANYA</brand>
@@ -3094,7 +3094,7 @@
     <stock>139</stock>
     <details><![CDATA[<h2>TROY 22204 Cr-V Bits Set, SL 3,0x25mm, 24 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>52.10</price1>
+    <price1>52.05</price1>
     <tax>20</tax>
     <barcode>4260122891375</barcode>
     <brand>KAMPANYA</brand>
@@ -3115,7 +3115,7 @@
     <stock>298</stock>
     <details><![CDATA[<h2>TROY 22205 Cr-V Bits Set, SL 4,0x25mm, 24 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>52.10</price1>
+    <price1>52.05</price1>
     <tax>20</tax>
     <barcode>4260122891382</barcode>
     <brand>KAMPANYA</brand>
@@ -3136,7 +3136,7 @@
     <stock>203</stock>
     <details><![CDATA[<h2>TROY 22206 Cr-V Bits Set, SL 4,5x25mm, 24 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>52.10</price1>
+    <price1>52.05</price1>
     <tax>20</tax>
     <barcode>4260122891399</barcode>
     <brand>KAMPANYA</brand>
@@ -3157,7 +3157,7 @@
     <stock>304</stock>
     <details><![CDATA[<h2>TROY 22207 Cr-V Bits Set, SL 5,0x25mm, 24 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>52.10</price1>
+    <price1>52.05</price1>
     <tax>20</tax>
     <barcode>4260122891405</barcode>
     <brand>KAMPANYA</brand>
@@ -3178,7 +3178,7 @@
     <stock>312</stock>
     <details><![CDATA[<h2>TROY 22208 Cr-V Bits Set, SL 6,0x25mm, 24 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>52.10</price1>
+    <price1>52.05</price1>
     <tax>20</tax>
     <barcode>4260122891412</barcode>
     <brand>KAMPANYA</brand>
@@ -3199,7 +3199,7 @@
     <stock>12</stock>
     <details><![CDATA[<h2>TROY 22209 Cr-V Bits Set, PZ0x25mm, 24 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>52.10</price1>
+    <price1>52.05</price1>
     <tax>20</tax>
     <barcode>4260122891429</barcode>
     <brand>KAMPANYA</brand>
@@ -3220,7 +3220,7 @@
     <stock>500</stock>
     <details><![CDATA[<h2>TROY 22212 Cr-V Bits Set, PZ3x25mm, 24 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>52.10</price1>
+    <price1>52.05</price1>
     <tax>20</tax>
     <barcode>4260122891450</barcode>
     <brand>KAMPANYA</brand>
@@ -3241,7 +3241,7 @@
     <stock>307</stock>
     <details><![CDATA[<h2>TROY 22213 Cr-V Bits Set, T10x25mm, 24 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>52.10</price1>
+    <price1>52.05</price1>
     <tax>20</tax>
     <barcode>4260122891467</barcode>
     <brand>KAMPANYA</brand>
@@ -3262,7 +3262,7 @@
     <stock>24</stock>
     <details><![CDATA[<h2>TROY 22214 Cr-V Bits Set, T15x25mm, 24 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>52.10</price1>
+    <price1>52.05</price1>
     <tax>20</tax>
     <barcode>4260122891474</barcode>
     <brand>KAMPANYA</brand>
@@ -3283,7 +3283,7 @@
     <stock>25</stock>
     <details><![CDATA[<h2>TROY 22215 Cr-V Bits Set, T20x25mm, 24 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>52.10</price1>
+    <price1>52.05</price1>
     <tax>20</tax>
     <barcode>4260122891481</barcode>
     <brand>KAMPANYA</brand>
@@ -3304,7 +3304,7 @@
     <stock>123</stock>
     <details><![CDATA[<h2>TROY 22216 Cr-V Bits Set, T25x25mm, 24 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>52.10</price1>
+    <price1>52.05</price1>
     <tax>20</tax>
     <barcode>4260122891498</barcode>
     <brand>KAMPANYA</brand>
@@ -3325,7 +3325,7 @@
     <stock>278</stock>
     <details><![CDATA[<h2>TROY 22217 Cr-V Bits Set, T27x25mm, 24 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>52.10</price1>
+    <price1>52.05</price1>
     <tax>20</tax>
     <barcode>4260122891504</barcode>
     <brand>KAMPANYA</brand>
@@ -3346,7 +3346,7 @@
     <stock>199</stock>
     <details><![CDATA[<h2>TROY 22219 Cr-V Bits Set, T40x25mm, 24 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>52.10</price1>
+    <price1>52.05</price1>
     <tax>20</tax>
     <barcode>4260122891528</barcode>
     <brand>KAMPANYA</brand>
@@ -3367,7 +3367,7 @@
     <stock>155</stock>
     <details><![CDATA[<h2>TROY 22222 Cr-V Bits Set, PH2x50mm, 12 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>62.52</price1>
+    <price1>62.46</price1>
     <tax>20</tax>
     <barcode>4260122891559</barcode>
     <brand>KAMPANYA</brand>
@@ -3388,7 +3388,7 @@
     <stock>778</stock>
     <details><![CDATA[<h2>TROY 22224 Cr-V Bits Set, SL 3,0x50mm, 12 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>62.52</price1>
+    <price1>62.46</price1>
     <tax>20</tax>
     <barcode>4260122891573</barcode>
     <brand>KAMPANYA</brand>
@@ -3409,7 +3409,7 @@
     <stock>7</stock>
     <details><![CDATA[<h2>TROY 22225 Cr-V Bits Set, SL 4,0x50mm, 12 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>62.52</price1>
+    <price1>62.46</price1>
     <tax>20</tax>
     <barcode>4260122891580</barcode>
     <brand>KAMPANYA</brand>
@@ -3430,7 +3430,7 @@
     <stock>51</stock>
     <details><![CDATA[<h2>TROY 22226 Cr-V Bits Set, SL 4,5x50mm, 12 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>62.52</price1>
+    <price1>62.46</price1>
     <tax>20</tax>
     <barcode>4260122891597</barcode>
     <brand>KAMPANYA</brand>
@@ -3451,7 +3451,7 @@
     <stock>311</stock>
     <details><![CDATA[<h2>TROY 22228 Cr-V Bits Set, SL 6,0x50mm, 12 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>62.52</price1>
+    <price1>62.46</price1>
     <tax>20</tax>
     <barcode>4260122891610</barcode>
     <brand>KAMPANYA</brand>
@@ -3472,7 +3472,7 @@
     <stock>166</stock>
     <details><![CDATA[<h2>TROY 22241 Torx Bits Set, T 20x50mm, 10 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>62.00</price1>
+    <price1>61.94</price1>
     <tax>20</tax>
     <barcode>4260122897728</barcode>
     <brand>TROY</brand>
@@ -3493,7 +3493,7 @@
     <stock>1</stock>
     <details><![CDATA[<h2>TROY 22242 Torx Bits Set, T 20x75mm, 10 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>109.41</price1>
+    <price1>109.31</price1>
     <tax>20</tax>
     <barcode>4260122897735</barcode>
     <brand>TROY</brand>
@@ -3514,7 +3514,7 @@
     <stock>276</stock>
     <details><![CDATA[<h2>TROY 22245 Torx Bits Set, T 25x50mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>47.41</price1>
+    <price1>47.37</price1>
     <tax>20</tax>
     <barcode>4260122898534</barcode>
     <brand>TROY</brand>
@@ -3535,7 +3535,7 @@
     <stock>206</stock>
     <details><![CDATA[<h2>TROY 22246 Torx Bits Set, T 25x75mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>109.41</price1>
+    <price1>109.31</price1>
     <tax>20</tax>
     <barcode>4260122898541</barcode>
     <brand>TROY</brand>
@@ -3556,7 +3556,7 @@
     <stock>236</stock>
     <details><![CDATA[<h2>TROY 22247 Torx Bits Set, T 25x150mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>130.25</price1>
+    <price1>130.13</price1>
     <tax>20</tax>
     <barcode>4260122898558</barcode>
     <brand>KAMPANYA</brand>
@@ -3577,7 +3577,7 @@
     <stock>5</stock>
     <details><![CDATA[<h2>TROY 22251 Bits Set, PH1x25mm, 50 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>312.60</price1>
+    <price1>312.30</price1>
     <tax>20</tax>
     <barcode>4260122892495</barcode>
     <brand>KAMPANYA</brand>
@@ -3598,7 +3598,7 @@
     <stock>77</stock>
     <details><![CDATA[<h2>TROY 22252 Bits Set, PH2x25mm, 100 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>468.90</price1>
+    <price1>468.45</price1>
     <tax>20</tax>
     <barcode>4260122892501</barcode>
     <brand>KAMPANYA</brand>
@@ -3619,7 +3619,7 @@
     <stock>701</stock>
     <details><![CDATA[<h2>TROY 22256 Bits Set, PH2x50mm, 100Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>690.33</price1>
+    <price1>689.66</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>KAMPANYA</brand>
@@ -3640,7 +3640,7 @@
     <stock>27</stock>
     <details><![CDATA[<h2>TROY 22290 Replaceable Bit Screwdriver, T-Handle</h2>]]></details>
     <currency>TL</currency>
-    <price1>222.47</price1>
+    <price1>222.25</price1>
     <tax>20</tax>
     <barcode>4260122898121</barcode>
     <brand>TROY</brand>
@@ -3661,7 +3661,7 @@
     <stock>606</stock>
     <details><![CDATA[<h2>TROY 22291 Hanger Bolt Driver Set, 8x65mm, 5 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>164.12</price1>
+    <price1>163.96</price1>
     <tax>20</tax>
     <barcode>4260122898459</barcode>
     <brand>TROY</brand>
@@ -3682,7 +3682,7 @@
     <stock>455</stock>
     <details><![CDATA[<h2>TROY 22292 Hanger Bolt Driver Set, 10x65mm, 5 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>151.35</price1>
+    <price1>151.21</price1>
     <tax>20</tax>
     <barcode>4260122898466</barcode>
     <brand>TROY</brand>
@@ -3703,7 +3703,7 @@
     <stock>307</stock>
     <details><![CDATA[<h2>TROY 22293 Darbeli Lokma Adaptorü 1/4&quot;den - 1/2&quot;e</h2>]]></details>
     <currency>TL</currency>
-    <price1>96.65</price1>
+    <price1>96.55</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -3724,7 +3724,7 @@
     <stock>28</stock>
     <details><![CDATA[<h2>TROY 22300 VDE Screwdriver Set, 7 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>605.40</price1>
+    <price1>604.82</price1>
     <tax>20</tax>
     <barcode>4260122891702</barcode>
     <brand>TROY</brand>
@@ -3745,7 +3745,7 @@
     <stock>496</stock>
     <details><![CDATA[<h2>TROY 22301 Bits Set, 113 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>729.40</price1>
+    <price1>728.70</price1>
     <tax>20</tax>
     <barcode>4260122891733</barcode>
     <brand>TROY</brand>
@@ -3766,7 +3766,7 @@
     <stock>467</stock>
     <details><![CDATA[<h2>TROY 22302 Bits Set, 100 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>401.17</price1>
+    <price1>400.79</price1>
     <tax>20</tax>
     <barcode>4260122891757</barcode>
     <brand>TROY</brand>
@@ -3787,7 +3787,7 @@
     <stock>13</stock>
     <details><![CDATA[<h2>TROY 22303 Combination Tool Set, 11 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>1932.91</price1>
+    <price1>1931.06</price1>
     <tax>20</tax>
     <barcode>4260122891771</barcode>
     <brand>TROY</brand>
@@ -3808,7 +3808,7 @@
     <stock>28</stock>
     <details><![CDATA[<h2>TROY 22304 Screwdriver Set, 6 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>747.64</price1>
+    <price1>746.92</price1>
     <tax>20</tax>
     <barcode>4260122891818</barcode>
     <brand>TROY</brand>
@@ -3829,7 +3829,7 @@
     <stock>41</stock>
     <details><![CDATA[<h2>TROY 22305 VDE Screwdriver Set, 7 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>802.34</price1>
+    <price1>801.57</price1>
     <tax>20</tax>
     <barcode>4260122891887</barcode>
     <brand>TROY</brand>
@@ -3850,7 +3850,7 @@
     <stock>17</stock>
     <details><![CDATA[<h2>TROY 22306 VDE Screwdriver Set, 6 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>1013.87</price1>
+    <price1>1012.89</price1>
     <tax>20</tax>
     <barcode>4260122891900</barcode>
     <brand>TROY</brand>
@@ -3871,7 +3871,7 @@
     <stock>26</stock>
     <details><![CDATA[<h2>TROY 22307 Nut Headed Screwdriver Set, 10 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>1542.68</price1>
+    <price1>1541.20</price1>
     <tax>20</tax>
     <barcode>4260122891924</barcode>
     <brand>TROY</brand>
@@ -3892,7 +3892,7 @@
     <stock>21</stock>
     <details><![CDATA[<h2>TROY 22308 Hex Key Set, T-handle</h2>]]></details>
     <currency>TL</currency>
-    <price1>1203.51</price1>
+    <price1>1202.36</price1>
     <tax>20</tax>
     <barcode>4260122891948</barcode>
     <brand>TROY</brand>
@@ -3913,7 +3913,7 @@
     <stock>283</stock>
     <details><![CDATA[<h2>TROY 22309 Replaceable Bit Screwdriver Set, 101 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>1021.16</price1>
+    <price1>1020.18</price1>
     <tax>20</tax>
     <barcode>4260122897131</barcode>
     <brand>TROY</brand>
@@ -3934,7 +3934,7 @@
     <stock>412</stock>
     <details><![CDATA[<h2>TROY 22310 Bits Set, 208 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>1495.27</price1>
+    <price1>1493.83</price1>
     <tax>20</tax>
     <barcode>4260122897612</barcode>
     <brand>TROY</brand>
@@ -3955,7 +3955,7 @@
     <stock>27</stock>
     <details><![CDATA[<h2>TROY 22311 VDE Screwdriver Set - 8 pieces</h2>]]></details>
     <currency>TL</currency>
-    <price1>1057.63</price1>
+    <price1>1056.62</price1>
     <tax>20</tax>
     <barcode>4260122890316</barcode>
     <brand>TROY</brand>
@@ -3976,7 +3976,7 @@
     <stock>469</stock>
     <details><![CDATA[<h2>TROY 22332 Screwdriver Set, 32 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>1458.80</price1>
+    <price1>1457.40</price1>
     <tax>20</tax>
     <barcode>4260122898213</barcode>
     <brand>TROY</brand>
@@ -3997,7 +3997,7 @@
     <stock>688</stock>
     <details><![CDATA[<h2>Troy 22344 Screwdriver Bit Set, 44 pieces</h2>]]></details>
     <currency>TL</currency>
-    <price1>273.53</price1>
+    <price1>273.26</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -4018,7 +4018,7 @@
     <stock>107</stock>
     <details><![CDATA[<h2>TROY 22350 Screwdriver Bits Set, 50 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>2005.85</price1>
+    <price1>2003.93</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -4039,7 +4039,7 @@
     <stock>201</stock>
     <details><![CDATA[<h2>TROY 23100 Laser Tape Measure 7,5 x 25mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>443.11</price1>
+    <price1>442.69</price1>
     <tax>20</tax>
     <barcode>4260122892082</barcode>
     <brand>TROY</brand>
@@ -4060,7 +4060,7 @@
     <stock>1218</stock>
     <details><![CDATA[<h2>TROY 23103 Tape Measure, 3mx16mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>85.70</price1>
+    <price1>85.62</price1>
     <tax>20</tax>
     <barcode>4260122891962</barcode>
     <brand>TROY</brand>
@@ -4081,7 +4081,7 @@
     <stock>4857</stock>
     <details><![CDATA[<h2>TROY 23105 Tape Measure, 5mx19mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>142.23</price1>
+    <price1>142.10</price1>
     <tax>20</tax>
     <barcode>4260122891979</barcode>
     <brand>TROY</brand>
@@ -4102,7 +4102,7 @@
     <stock>3802</stock>
     <details><![CDATA[<h2>TROY 23105-25 Tape Measure, 5mx25mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>155.00</price1>
+    <price1>154.85</price1>
     <tax>20</tax>
     <barcode>4260122893065</barcode>
     <brand>TROY</brand>
@@ -4123,7 +4123,7 @@
     <stock>2043</stock>
     <details><![CDATA[<h2>TROY 23110 Tape Measure, 10mx25mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>350.11</price1>
+    <price1>349.78</price1>
     <tax>20</tax>
     <barcode>4260122891986</barcode>
     <brand>TROY</brand>
@@ -4144,7 +4144,7 @@
     <stock>1532</stock>
     <details><![CDATA[<h2>TROY 23122 Tape Measure, 2mx16mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>57.31</price1>
+    <price1>57.26</price1>
     <tax>20</tax>
     <barcode>4260122891993</barcode>
     <brand>KAMPANYA</brand>
@@ -4165,7 +4165,7 @@
     <stock>100</stock>
     <details><![CDATA[<h2>TROY 23123 Tape Measure, 3mx16mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>107.59</price1>
+    <price1>107.48</price1>
     <tax>20</tax>
     <barcode>4260122892006</barcode>
     <brand>TROY</brand>
@@ -4186,7 +4186,7 @@
     <stock>23</stock>
     <details><![CDATA[<h2>TROY 23124 Tape Measure, 3mx16mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>118.53</price1>
+    <price1>118.41</price1>
     <tax>20</tax>
     <barcode>4260122892013</barcode>
     <brand>TROY</brand>
@@ -4207,7 +4207,7 @@
     <stock>2</stock>
     <details><![CDATA[<h2>TROY 23126 Tape Measure, 5mx19mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>186.00</price1>
+    <price1>185.82</price1>
     <tax>20</tax>
     <barcode>4260122892037</barcode>
     <brand>TROY</brand>
@@ -4228,7 +4228,7 @@
     <stock>1092</stock>
     <details><![CDATA[<h2>TROY 23126 Tape Measure (5mx19mm)</h2>]]></details>
     <currency>TL</currency>
-    <price1>186.00</price1>
+    <price1>185.82</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -4249,7 +4249,7 @@
     <stock>60</stock>
     <details><![CDATA[<h2>TROY 23132 Long Tape, 20m x 13mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>368.35</price1>
+    <price1>367.99</price1>
     <tax>20</tax>
     <barcode>4260122892051</barcode>
     <brand>TROY</brand>
@@ -4270,7 +4270,7 @@
     <stock>107</stock>
     <details><![CDATA[<h2>TROY 23133 Long Tape, 30m x 13mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>463.17</price1>
+    <price1>462.72</price1>
     <tax>20</tax>
     <barcode>4260122892068</barcode>
     <brand>TROY</brand>
@@ -4291,7 +4291,7 @@
     <stock>35</stock>
     <details><![CDATA[<h2>TROY 23135 Long Tape, 50m x 13mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>692.93</price1>
+    <price1>692.27</price1>
     <tax>20</tax>
     <barcode>4260122892075</barcode>
     <brand>TROY</brand>
@@ -4312,7 +4312,7 @@
     <stock>451</stock>
     <details><![CDATA[<h2>TROY 23142 Surveyors Tape, 20m, 13×0.18mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>419.41</price1>
+    <price1>419.00</price1>
     <tax>20</tax>
     <barcode>4260122897179</barcode>
     <brand>TROY</brand>
@@ -4333,7 +4333,7 @@
     <stock>67</stock>
     <details><![CDATA[<h2>TROY 23143 Surveyors Tape, 30m, 13×0.18mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>485.05</price1>
+    <price1>484.59</price1>
     <tax>20</tax>
     <barcode>4260122897186</barcode>
     <brand>TROY</brand>
@@ -4354,7 +4354,7 @@
     <stock>817</stock>
     <details><![CDATA[<h2>TROY 23152 Surveyors Tape, 20m, 13×0.18mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>510.58</price1>
+    <price1>510.09</price1>
     <tax>20</tax>
     <barcode>4260122897209</barcode>
     <brand>TROY</brand>
@@ -4375,7 +4375,7 @@
     <stock>231</stock>
     <details><![CDATA[<h2>TROY 23153 Surveyors Tape, 30m, 13×0.18mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>598.11</price1>
+    <price1>597.53</price1>
     <tax>20</tax>
     <barcode>4260122897216</barcode>
     <brand>TROY</brand>
@@ -4396,7 +4396,7 @@
     <stock>138</stock>
     <details><![CDATA[<h2>TROY 23155 Surveyors Tape, 50m, 13×0.18mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>784.11</price1>
+    <price1>783.35</price1>
     <tax>20</tax>
     <barcode>4260122897223</barcode>
     <brand>TROY</brand>
@@ -4417,7 +4417,7 @@
     <stock>2941</stock>
     <details><![CDATA[<h2>TROY 23163 Tape Measure, 3mx16mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>109.41</price1>
+    <price1>109.31</price1>
     <tax>20</tax>
     <barcode>4260167670782</barcode>
     <brand>TROY</brand>
@@ -4438,7 +4438,7 @@
     <stock>7</stock>
     <details><![CDATA[<h2>TROY 23351 Professional Spirit Level, 50cm</h2>]]></details>
     <currency>TL</currency>
-    <price1>273.53</price1>
+    <price1>273.26</price1>
     <tax>20</tax>
     <barcode>4260122895830</barcode>
     <brand>TROY</brand>
@@ -4459,7 +4459,7 @@
     <stock>655</stock>
     <details><![CDATA[<h2>TROY 23360 Professional Spirit Level, 60cm</h2>]]></details>
     <currency>TL</currency>
-    <price1>273.53</price1>
+    <price1>273.26</price1>
     <tax>20</tax>
     <barcode>4260122894536</barcode>
     <brand>TROY</brand>
@@ -4480,7 +4480,7 @@
     <stock>764</stock>
     <details><![CDATA[<h2>TROY 23380 Professional Spirit Level, 80cm</h2>]]></details>
     <currency>TL</currency>
-    <price1>328.23</price1>
+    <price1>327.91</price1>
     <tax>20</tax>
     <barcode>4260122894543</barcode>
     <brand>TROY</brand>
@@ -4501,7 +4501,7 @@
     <stock>20</stock>
     <details><![CDATA[<h2>TROY 23381 Professional Spirit Level, 80cm</h2>]]></details>
     <currency>TL</currency>
-    <price1>510.58</price1>
+    <price1>510.09</price1>
     <tax>20</tax>
     <barcode>4260122895854</barcode>
     <brand>TROY</brand>
@@ -4522,7 +4522,7 @@
     <stock>85</stock>
     <details><![CDATA[<h2>TROY 23461 Try and Miter Square, 600mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>310.00</price1>
+    <price1>309.70</price1>
     <tax>20</tax>
     <barcode>4260122897056</barcode>
     <brand>TROY</brand>
@@ -4543,7 +4543,7 @@
     <stock>4504</stock>
     <details><![CDATA[<h2>TROY 24000 Universal Cabinet Key</h2>]]></details>
     <currency>TL</currency>
-    <price1>127.65</price1>
+    <price1>127.52</price1>
     <tax>20</tax>
     <barcode>4260122899180</barcode>
     <brand>TROY</brand>
@@ -4564,7 +4564,7 @@
     <stock>737</stock>
     <details><![CDATA[<h2>TROY 24001 Cable Stripper Ø 8-28mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>140.41</price1>
+    <price1>140.27</price1>
     <tax>20</tax>
     <barcode>4260122892099</barcode>
     <brand>TROY</brand>
@@ -4585,7 +4585,7 @@
     <stock>631</stock>
     <details><![CDATA[<h2>TROY 24002 Cable Stripper Ø 37-47mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>120.35</price1>
+    <price1>120.24</price1>
     <tax>20</tax>
     <barcode>4260122892105</barcode>
     <brand>TROY</brand>
@@ -4603,10 +4603,10 @@
     <id>905</id>
     <code>T 24004</code>
     <label>TROY 24004 Cable Stripper Ø 37-47mm</label>
-    <stock>705</stock>
+    <stock>700</stock>
     <details><![CDATA[<h2>TROY 24004 Cable Stripper Ø 37-47mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>125.82</price1>
+    <price1>125.70</price1>
     <tax>20</tax>
     <barcode>4260122892112</barcode>
     <brand>TROY</brand>
@@ -4627,7 +4627,7 @@
     <stock>808</stock>
     <details><![CDATA[<h2>TROY 24005 Crimping Pliers, 200mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>302.70</price1>
+    <price1>302.41</price1>
     <tax>20</tax>
     <barcode>4260122892136</barcode>
     <brand>TROY</brand>
@@ -4648,7 +4648,7 @@
     <stock>991</stock>
     <details><![CDATA[<h2>TROY 24006 Kablo Sıyırma-Pabuç Sıkma (225mm)</h2>]]></details>
     <currency>TL</currency>
-    <price1>410.29</price1>
+    <price1>409.89</price1>
     <tax>20</tax>
     <barcode>4260122892143</barcode>
     <brand>TROY</brand>
@@ -4669,7 +4669,7 @@
     <stock>1263</stock>
     <details><![CDATA[<h2>TROY 24007 Kablo Sıyırıcı (Otomatik)</h2>]]></details>
     <currency>TL</currency>
-    <price1>419.41</price1>
+    <price1>419.00</price1>
     <tax>20</tax>
     <barcode>4260122892150</barcode>
     <brand>TROY</brand>
@@ -4687,10 +4687,10 @@
     <id>999</id>
     <code>T 24008</code>
     <label>TROY 24008 Crimping Plier for Western Plugs</label>
-    <stock>417</stock>
+    <stock>413</stock>
     <details><![CDATA[<h2>TROY 24008 Crimping Plier for Western Plugs</h2>]]></details>
     <currency>TL</currency>
-    <price1>474.11</price1>
+    <price1>473.66</price1>
     <tax>20</tax>
     <barcode>4260122898251</barcode>
     <brand>TROY</brand>
@@ -4711,7 +4711,7 @@
     <stock>96</stock>
     <details><![CDATA[<h2>TROY 24009 Mekanik Kollu Pabuç Sıkma Pensesi (380mm)</h2>]]></details>
     <currency>TL</currency>
-    <price1>2954.07</price1>
+    <price1>2951.24</price1>
     <tax>20</tax>
     <barcode>4260167670348</barcode>
     <brand>TROY</brand>
@@ -4732,7 +4732,7 @@
     <stock>4</stock>
     <details><![CDATA[<h2>TROY 24009-R Spare Jaw for Mechanical Crimping Tool</h2>]]></details>
     <currency>TL</currency>
-    <price1>381.11</price1>
+    <price1>380.75</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -4753,7 +4753,7 @@
     <stock>105</stock>
     <details><![CDATA[<h2>TROY 24010 Mekanik Kollu Pabuç Sıkma Pensesi (650mm)</h2>]]></details>
     <currency>TL</currency>
-    <price1>5871.67</price1>
+    <price1>5866.04</price1>
     <tax>20</tax>
     <barcode>4260122896837</barcode>
     <brand>TROY</brand>
@@ -4774,7 +4774,7 @@
     <stock>1</stock>
     <details><![CDATA[<h2>TROY 24010-R Spare Jaw for Mechanical Crimping Tool</h2>]]></details>
     <currency>TL</currency>
-    <price1>769.52</price1>
+    <price1>768.78</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -4792,10 +4792,10 @@
     <id>747</id>
     <code>T 24014</code>
     <label>TROY 24014 Universal Cabinet Key</label>
-    <stock>1787</stock>
+    <stock>1781</stock>
     <details><![CDATA[<h2>TROY 24014 Universal Cabinet Key</h2>]]></details>
     <currency>TL</currency>
-    <price1>182.35</price1>
+    <price1>182.18</price1>
     <tax>20</tax>
     <barcode>4260167670591</barcode>
     <brand>TROY</brand>
@@ -4813,10 +4813,10 @@
     <id>2796</id>
     <code>T 24015</code>
     <label>TROY 24015 Cable Stripper and Cutter, 9"</label>
-    <stock>727</stock>
+    <stock>725</stock>
     <details><![CDATA[<h2>TROY 24015 Cable Stripper and Cutter, 9&quot;</h2>]]></details>
     <currency>TL</currency>
-    <price1>392.05</price1>
+    <price1>391.68</price1>
     <tax>20</tax>
     <barcode>4260167671376-SS</barcode>
     <brand>TROY</brand>
@@ -4837,7 +4837,7 @@
     <stock>97</stock>
     <details><![CDATA[<h2>TROY 24021 Cable Cutter, 250mm2</h2>]]></details>
     <currency>TL</currency>
-    <price1>1385.86</price1>
+    <price1>1384.53</price1>
     <tax>20</tax>
     <barcode>4260167670447</barcode>
     <brand>TROY</brand>
@@ -4858,7 +4858,7 @@
     <stock>25</stock>
     <details><![CDATA[<h2>TROY 24022 Kablo Kesme Makası, 500mm2</h2>]]></details>
     <currency>TL</currency>
-    <price1>3355.24</price1>
+    <price1>3352.02</price1>
     <tax>20</tax>
     <barcode>4260167670454</barcode>
     <brand>TROY</brand>
@@ -4879,7 +4879,7 @@
     <stock>113</stock>
     <details><![CDATA[<h2>TROY 24023 3 Way Extension Cord</h2>]]></details>
     <currency>TL</currency>
-    <price1>317.81</price1>
+    <price1>317.50</price1>
     <tax>20</tax>
     <barcode>4260122892174</barcode>
     <brand>KAMPANYA</brand>
@@ -4900,7 +4900,7 @@
     <stock>136</stock>
     <details><![CDATA[<h2>TROY 24025 5 Way Extension Cord w. USB</h2>]]></details>
     <currency>TL</currency>
-    <price1>364.70</price1>
+    <price1>364.35</price1>
     <tax>20</tax>
     <barcode>4260122895601</barcode>
     <brand>KAMPANYA</brand>
@@ -4921,7 +4921,7 @@
     <stock>29</stock>
     <details><![CDATA[<h2>TROY 24030 Extension Cord, 30m</h2>]]></details>
     <currency>TL</currency>
-    <price1>2042.32</price1>
+    <price1>2040.36</price1>
     <tax>20</tax>
     <barcode>4260122895427</barcode>
     <brand>TROY</brand>
@@ -4942,7 +4942,7 @@
     <stock>75</stock>
     <details><![CDATA[<h2>TROY 24050 Cable Reel, 50m</h2>]]></details>
     <currency>TL</currency>
-    <price1>2407.02</price1>
+    <price1>2404.71</price1>
     <tax>20</tax>
     <barcode>4260122895434</barcode>
     <brand>TROY</brand>
@@ -4963,7 +4963,7 @@
     <stock>638</stock>
     <details><![CDATA[<h2>TROY 25000 Iron Plane</h2>]]></details>
     <currency>TL</currency>
-    <price1>765.87</price1>
+    <price1>765.13</price1>
     <tax>20</tax>
     <barcode>4260122899210</barcode>
     <brand>TROY</brand>
@@ -4984,7 +4984,7 @@
     <stock>11</stock>
     <details><![CDATA[<h2>TROY 25001 Laminate Cutter</h2>]]></details>
     <currency>TL</currency>
-    <price1>7512.82</price1>
+    <price1>7505.61</price1>
     <tax>20</tax>
     <barcode>4260122894413</barcode>
     <brand>TROY</brand>
@@ -5005,7 +5005,7 @@
     <stock>18</stock>
     <details><![CDATA[<h2>TROY 25002 Precision Mitre Saw, 550 mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>2151.73</price1>
+    <price1>2149.66</price1>
     <tax>20</tax>
     <barcode>4260122898695</barcode>
     <brand>TROY</brand>
@@ -5026,7 +5026,7 @@
     <stock>369</stock>
     <details><![CDATA[<h2>TROY 25003 Frame Clamp</h2>]]></details>
     <currency>TL</currency>
-    <price1>401.17</price1>
+    <price1>400.79</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -5047,7 +5047,7 @@
     <stock>214</stock>
     <details><![CDATA[<h2>TROY 25004 Wood Carving Set, 12 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>1422.33</price1>
+    <price1>1420.97</price1>
     <tax>20</tax>
     <barcode>4260167671130</barcode>
     <brand>TROY</brand>
@@ -5068,7 +5068,7 @@
     <stock>39</stock>
     <details><![CDATA[<h2>TROY 25005 Kıskaçlı Alüminyum Testere Kılavuzu, 60cm</h2>]]></details>
     <currency>TL</currency>
-    <price1>929.99</price1>
+    <price1>929.09</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -5089,7 +5089,7 @@
     <stock>126</stock>
     <details><![CDATA[<h2>TROY 25007 Kıskaçlı Alüminyum Testere Kılavuzu, 122cm</h2>]]></details>
     <currency>TL</currency>
-    <price1>1422.33</price1>
+    <price1>1420.97</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -5110,7 +5110,7 @@
     <stock>173</stock>
     <details><![CDATA[<h2>TROY 25008 Lathe Chisel Set, 8 Pcs</h2>]]></details>
     <currency>TL</currency>
-    <price1>1823.50</price1>
+    <price1>1821.75</price1>
     <tax>20</tax>
     <barcode>4260122893744</barcode>
     <brand>TROY</brand>
@@ -5131,7 +5131,7 @@
     <stock>64</stock>
     <details><![CDATA[<h2>TROY 25010 Auger Bit, 10x400mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>80.23</price1>
+    <price1>80.16</price1>
     <tax>20</tax>
     <barcode>4260122893133</barcode>
     <brand>TROY</brand>
@@ -5152,7 +5152,7 @@
     <stock>8</stock>
     <details><![CDATA[<h2>TROY 25012 Auger Bit, 12x400mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>94.82</price1>
+    <price1>94.73</price1>
     <tax>20</tax>
     <barcode>4260122893188</barcode>
     <brand>TROY</brand>
@@ -5173,7 +5173,7 @@
     <stock>77</stock>
     <details><![CDATA[<h2>TROY 25014 Auger Bit, 14x400mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>114.88</price1>
+    <price1>114.77</price1>
     <tax>20</tax>
     <barcode>4260122893195</barcode>
     <brand>TROY</brand>
@@ -5194,7 +5194,7 @@
     <stock>127</stock>
     <details><![CDATA[<h2>TROY 25016 Auger Bit, 16x400mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>155.00</price1>
+    <price1>154.85</price1>
     <tax>20</tax>
     <barcode>4260122893201</barcode>
     <brand>TROY</brand>
@@ -5212,10 +5212,10 @@
     <id>3178</id>
     <code>T25030</code>
     <label>TROY 25030 İşkence (50x150mm)</label>
-    <stock>3100</stock>
+    <stock>3080</stock>
     <details><![CDATA[<h2>TROY 25030 İşkence (50x150mm)</h2>]]></details>
     <currency>TL</currency>
-    <price1>165.94</price1>
+    <price1>165.78</price1>
     <tax>20</tax>
     <barcode>4260122899616</barcode>
     <brand>TROY</brand>
@@ -5236,7 +5236,7 @@
     <stock>939</stock>
     <details><![CDATA[<h2>TROY 25031 Clamp, F-Type, 50x250mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>165.94</price1>
+    <price1>165.78</price1>
     <tax>20</tax>
     <barcode>4260122899623</barcode>
     <brand>TROY</brand>
@@ -5257,7 +5257,7 @@
     <stock>3800</stock>
     <details><![CDATA[<h2>TROY 25032 İşkence (50x300mm)</h2>]]></details>
     <currency>TL</currency>
-    <price1>200.59</price1>
+    <price1>200.39</price1>
     <tax>20</tax>
     <barcode>4260122899630</barcode>
     <brand>TROY</brand>
@@ -5278,7 +5278,7 @@
     <stock>809</stock>
     <details><![CDATA[<h2>TROY 25033 Clamp, F-Type, 120x200mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>401.17</price1>
+    <price1>400.79</price1>
     <tax>20</tax>
     <barcode>4260122899647</barcode>
     <brand>TROY</brand>
@@ -5299,7 +5299,7 @@
     <stock>635</stock>
     <details><![CDATA[<h2>TROY 25034 Clamp, F-Type, 120x300mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>492.35</price1>
+    <price1>491.87</price1>
     <tax>20</tax>
     <barcode>4260122899654</barcode>
     <brand>TROY</brand>
@@ -5320,7 +5320,7 @@
     <stock>76</stock>
     <details><![CDATA[<h2>TROY 25035 Clamp, F-Type, 120x500mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>647.34</price1>
+    <price1>646.72</price1>
     <tax>20</tax>
     <barcode>4260122899661</barcode>
     <brand>TROY</brand>
@@ -5341,7 +5341,7 @@
     <stock>100</stock>
     <details><![CDATA[<h2>TROY 25036 Clamp, F-Type, 120x800mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>784.11</price1>
+    <price1>783.35</price1>
     <tax>20</tax>
     <barcode>4260122899678</barcode>
     <brand>TROY</brand>
@@ -5362,7 +5362,7 @@
     <stock>99</stock>
     <details><![CDATA[<h2>TROY 25037 Clamp, F-Type, 120x1000mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>857.05</price1>
+    <price1>856.22</price1>
     <tax>20</tax>
     <barcode>4260122899685</barcode>
     <brand>TROY</brand>
@@ -5383,7 +5383,7 @@
     <stock>2676</stock>
     <details><![CDATA[<h2>TROY 25038 Köşe Mengenesi (0-75mm)</h2>]]></details>
     <currency>TL</currency>
-    <price1>156.82</price1>
+    <price1>156.67</price1>
     <tax>20</tax>
     <barcode>4260122899951</barcode>
     <brand>TROY</brand>
@@ -5404,7 +5404,7 @@
     <stock>303</stock>
     <details><![CDATA[<h2>TROY 25039 Clamp, F-Type, 80x250mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>273.53</price1>
+    <price1>273.26</price1>
     <tax>20</tax>
     <barcode>4260122898817</barcode>
     <brand>TROY</brand>
@@ -5425,7 +5425,7 @@
     <stock>686</stock>
     <details><![CDATA[<h2>TROY 25040 Clamp, F-Type, 80x300mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>277.17</price1>
+    <price1>276.91</price1>
     <tax>20</tax>
     <barcode>4260122897506</barcode>
     <brand>TROY</brand>
@@ -5446,7 +5446,7 @@
     <stock>659</stock>
     <details><![CDATA[<h2>TROY 25041 Clamp, F-Type, 80x300mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>288.11</price1>
+    <price1>287.84</price1>
     <tax>20</tax>
     <barcode>4260167670577</barcode>
     <brand>TROY</brand>
@@ -5467,7 +5467,7 @@
     <stock>539</stock>
     <details><![CDATA[<h2>TROY 25049 Boru Tipi İşkence Seti 3/4&quot;</h2>]]></details>
     <currency>TL</currency>
-    <price1>607.23</price1>
+    <price1>606.64</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -5488,7 +5488,7 @@
     <stock>2745</stock>
     <details><![CDATA[<h2>TROY 25053 Mandal Tipi İşkence (76mm)</h2>]]></details>
     <currency>TL</currency>
-    <price1>41.94</price1>
+    <price1>41.90</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -5509,7 +5509,7 @@
     <stock>5418</stock>
     <details><![CDATA[<h2>TROY 25054 Clamp, C-Type, 4&quot;</h2>]]></details>
     <currency>TL</currency>
-    <price1>63.82</price1>
+    <price1>63.76</price1>
     <tax>20</tax>
     <barcode>4260167670515</barcode>
     <brand>TROY</brand>
@@ -5527,10 +5527,10 @@
     <id>1490</id>
     <code>T 25056</code>
     <label>TROY 25056 Clamp, C-Type, 6"</label>
-    <stock>2718</stock>
+    <stock>2716</stock>
     <details><![CDATA[<h2>TROY 25056 Clamp, C-Type, 6&quot;</h2>]]></details>
     <currency>TL</currency>
-    <price1>103.94</price1>
+    <price1>103.84</price1>
     <tax>20</tax>
     <barcode>4260167670522</barcode>
     <brand>TROY</brand>
@@ -5551,7 +5551,7 @@
     <stock>3904</stock>
     <details><![CDATA[<h2>TROY 25059 Clamp, C-Type, 9&quot;</h2>]]></details>
     <currency>TL</currency>
-    <price1>140.41</price1>
+    <price1>140.27</price1>
     <tax>20</tax>
     <barcode>4260167670539</barcode>
     <brand>TROY</brand>
@@ -5572,7 +5572,7 @@
     <stock>1416</stock>
     <details><![CDATA[<h2>TROY 25062 C-Tipi İşkence, 51mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>100.29</price1>
+    <price1>100.20</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -5593,7 +5593,7 @@
     <stock>200</stock>
     <details><![CDATA[<h2>TROY 25063 C-Type Clamp, 3&quot;</h2>]]></details>
     <currency>TL</currency>
-    <price1>180.53</price1>
+    <price1>180.35</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -5614,7 +5614,7 @@
     <stock>603</stock>
     <details><![CDATA[<h2>TROY 25064 C-Type Clamp, 4&quot;</h2>]]></details>
     <currency>TL</currency>
-    <price1>207.88</price1>
+    <price1>207.68</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -5635,7 +5635,7 @@
     <stock>698</stock>
     <details><![CDATA[<h2>TROY 25070 Woodworking Angle Grinding Disc, 100mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>237.06</price1>
+    <price1>236.83</price1>
     <tax>20</tax>
     <barcode>4260167671185</barcode>
     <brand>TROY</brand>
@@ -5656,7 +5656,7 @@
     <stock>887</stock>
     <details><![CDATA[<h2>TROY 25071 Woodworking Angle Grinding Disc, 100mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>237.06</price1>
+    <price1>236.83</price1>
     <tax>20</tax>
     <barcode>4260167671192</barcode>
     <brand>TROY</brand>
@@ -5677,7 +5677,7 @@
     <stock>848</stock>
     <details><![CDATA[<h2>TROY 25072 Avuç Taşlamalar için Ahşap Törpü Diski, Konik, 100mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>255.29</price1>
+    <price1>255.05</price1>
     <tax>20</tax>
     <barcode>4260167671208</barcode>
     <brand>TROY</brand>
@@ -5698,7 +5698,7 @@
     <stock>1003</stock>
     <details><![CDATA[<h2>TROY 25073 Avuç Taşlamalar için Ahşap Törpü Diski, Yarı Küre, 84mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>242.53</price1>
+    <price1>242.29</price1>
     <tax>20</tax>
     <barcode>4260167671215</barcode>
     <brand>TROY</brand>
@@ -5719,7 +5719,7 @@
     <stock>185</stock>
     <details><![CDATA[<h2>TROY 25074 Angle Grinder Wood Carving Disc, 125mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>246.17</price1>
+    <price1>245.94</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -5740,7 +5740,7 @@
     <stock>264</stock>
     <details><![CDATA[<h2>TROY 25075 Angle Grinder Wood Carving Disc, Flat, 125mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>282.64</price1>
+    <price1>282.37</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -5761,7 +5761,7 @@
     <stock>198</stock>
     <details><![CDATA[<h2>TROY 25076 Angle Grinder Wood Carving Disc, Trapezoidal, 125mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>291.76</price1>
+    <price1>291.48</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -5782,7 +5782,7 @@
     <stock>187</stock>
     <details><![CDATA[<h2>TROY 25077 Angle Grinder Wood Carving Disc, Semi-spherical, 125mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>295.41</price1>
+    <price1>295.12</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -5803,7 +5803,7 @@
     <stock>496</stock>
     <details><![CDATA[<h2>TROY 25080 Avuç Taşlama İçin Küresel Ahşap Zımpara, Öğütme Ucu, M14-20</h2>]]></details>
     <currency>TL</currency>
-    <price1>299.05</price1>
+    <price1>298.77</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -5824,7 +5824,7 @@
     <stock>441</stock>
     <details><![CDATA[<h2>TROY 25081 Spherical Grinding Head for Angle Grinders, M14-30</h2>]]></details>
     <currency>TL</currency>
-    <price1>339.17</price1>
+    <price1>338.85</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -5845,7 +5845,7 @@
     <stock>660</stock>
     <details><![CDATA[<h2>TROY 25082 Avuç Taşlama İçin Küresel Ahşap Zımpara, Öğütme Ucu, M14-40</h2>]]></details>
     <currency>TL</currency>
-    <price1>357.41</price1>
+    <price1>357.06</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -5866,7 +5866,7 @@
     <stock>420</stock>
     <details><![CDATA[<h2>TROY 25088 Wood Carving Disc for Angle Grinders, 8 Teeth</h2>]]></details>
     <currency>TL</currency>
-    <price1>619.99</price1>
+    <price1>619.40</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -5887,7 +5887,7 @@
     <stock>402</stock>
     <details><![CDATA[<h2>TROY 25090 Wood carving disc for angle grinder 100 mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>320.94</price1>
+    <price1>320.63</price1>
     <tax>20</tax>
     <barcode>4260122899005--</barcode>
     <brand>TROY</brand>
@@ -5908,7 +5908,7 @@
     <stock>353</stock>
     <details><![CDATA[<h2>TROY 25091 Wood carving disc for angle grinder 115 mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>350.11</price1>
+    <price1>349.78</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -5929,7 +5929,7 @@
     <stock>1390</stock>
     <details><![CDATA[<h2>TROY 25112 Tetik Tipi İşkence, 30cm</h2>]]></details>
     <currency>TL</currency>
-    <price1>350.11</price1>
+    <price1>349.78</price1>
     <tax>20</tax>
     <barcode>4260167671598</barcode>
     <brand>TROY</brand>
@@ -5950,7 +5950,7 @@
     <stock>802</stock>
     <details><![CDATA[<h2>TROY 25118 Tetik Tipi İşkence, 45cm</h2>]]></details>
     <currency>TL</currency>
-    <price1>419.41</price1>
+    <price1>419.00</price1>
     <tax>20</tax>
     <barcode>4260167671604</barcode>
     <brand>TROY</brand>
@@ -5971,7 +5971,7 @@
     <stock>372</stock>
     <details><![CDATA[<h2>TROY 25136 Tetik Tipi İşkence, 90cm</h2>]]></details>
     <currency>TL</currency>
-    <price1>605.40</price1>
+    <price1>604.82</price1>
     <tax>20</tax>
     <barcode>4260167671611</barcode>
     <brand>TROY</brand>
@@ -5992,7 +5992,7 @@
     <stock>88</stock>
     <details><![CDATA[<h2>TROY 25204 Wood cutting circular saw blade - 40 teeth 255 mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>875.28</price1>
+    <price1>874.44</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -6013,7 +6013,7 @@
     <stock>83</stock>
     <details><![CDATA[<h2>TROY 25206 Wood cutting circular saw blade - 60 teeth 255 mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>948.22</price1>
+    <price1>947.31</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -6034,7 +6034,7 @@
     <stock>95</stock>
     <details><![CDATA[<h2>TROY 25254 Wood cutting circular saw blade - 40 teeth 305 mm</h2>]]></details>
     <currency>TL</currency>
-    <price1>1458.80</price1>
+    <price1>1457.40</price1>
     <tax>20</tax>
     <barcode></barcode>
     <brand>TROY</brand>
@@ -6047,5 +6047,2021 @@
     <picture4></picture4>
     <picture5></picture5>
     <sourceUrl>https://www.duna.com.tr/troy-25254-wood-cutting-circular-saw-blade-40-teeth-305-mm</sourceUrl>
+  </item>
+  <item>
+    <id>2943</id>
+    <code>T 25256</code>
+    <label>TROY 25256 Wood cutting circular saw blade - 60 teeth 305 mm</label>
+    <stock>87</stock>
+    <details><![CDATA[<h2>TROY 25256 Wood cutting circular saw blade - 60 teeth 305 mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>1530.27</price1>
+    <tax>20</tax>
+    <barcode></barcode>
+    <brand>TROY</brand>
+    <mainCategory>Marangoz Aletleri</mainCategory>
+    <category>Sharpening Supplies</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-25256-wood-cutting-circular-saw-blade-60-teeth-305-mm-sharpening-supplies-troy-4682631-29-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-25256-wood-cutting-circular-saw-blade-60-teeth-305-mm</sourceUrl>
+  </item>
+  <item>
+    <id>2783</id>
+    <code>T 25301</code>
+    <label>TROY 25301 Hacksaw, 25cm</label>
+    <stock>390</stock>
+    <details><![CDATA[<h2>TROY 25301 Hacksaw, 25cm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>218.61</price1>
+    <tax>20</tax>
+    <barcode>4260122894116</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Delici ve Kesici Aletler</mainCategory>
+    <category>Saws</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy25301hacksaw25cm-saws-troy-4687141-27-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy25301hacksaw25cm</sourceUrl>
+  </item>
+  <item>
+    <id>2776</id>
+    <code>T 25302</code>
+    <label>TROY 25302 Hacksaw, 25cm</label>
+    <stock>364</stock>
+    <details><![CDATA[<h2>TROY 25302 Hacksaw, 25cm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>218.61</price1>
+    <tax>20</tax>
+    <barcode>4260122894109</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Delici ve Kesici Aletler</mainCategory>
+    <category>Saws</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy25302hacksaw25cm-saws-troy-4683490-27-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy25302hacksaw25cm</sourceUrl>
+  </item>
+  <item>
+    <id>2778</id>
+    <code>T 25303</code>
+    <label>TROY 25303 Hacksaw with Two Sheets for Wood and Metal, 25.4cm</label>
+    <stock>587</stock>
+    <details><![CDATA[<h2>TROY 25303 Hacksaw with Two Sheets for Wood and Metal, 25.4cm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>400.79</price1>
+    <tax>20</tax>
+    <barcode>4260122893959</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Delici ve Kesici Aletler</mainCategory>
+    <category>Saws</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy25303hacksawwithtwosheetsforwoodandmetal25-saws-troy-4682998-27-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy25303hacksawwithtwosheetsforwoodandmetal25</sourceUrl>
+  </item>
+  <item>
+    <id>2779</id>
+    <code>T 25304</code>
+    <label>TROY 25304 Hacksaw, 25.4cm</label>
+    <stock>139</stock>
+    <details><![CDATA[<h2>TROY 25304 Hacksaw, 25.4cm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>233.18</price1>
+    <tax>20</tax>
+    <barcode>4260122899791-</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Delici ve Kesici Aletler</mainCategory>
+    <category>Saws</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy25304hacksaw25-saws-troy-4686183-27-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy25304hacksaw25</sourceUrl>
+  </item>
+  <item>
+    <id>3055</id>
+    <code>T 25900</code>
+    <label>TROY 25900 Sanding Belt Eraser</label>
+    <stock>251</stock>
+    <details><![CDATA[<h2>TROY 25900 Sanding Belt Eraser</h2>]]></details>
+    <currency>TL</currency>
+    <price1>236.83</price1>
+    <tax>20</tax>
+    <barcode></barcode>
+    <brand>TROY</brand>
+    <mainCategory>El Aletleri</mainCategory>
+    <category>Whetstones</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-25900-sanding-belt-eraser-whetstones-troy-4687148-30-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-25900-sanding-belt-eraser</sourceUrl>
+  </item>
+  <item>
+    <id>2786</id>
+    <code>T 25901</code>
+    <label>TROY 25901 Dovetail Scriber Guide Tool</label>
+    <stock>230</stock>
+    <details><![CDATA[<h2>TROY 25901 Dovetail Scriber Guide Tool</h2>]]></details>
+    <currency>TL</currency>
+    <price1>309.70</price1>
+    <tax>20</tax>
+    <barcode>4260167671390</barcode>
+    <brand>TROY</brand>
+    <mainCategory>İnşaat Aletleri</mainCategory>
+    <category>Try and Miter Squares</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy25901dovetailscriberguidetool-try-and-miter-squares-troy-4687020-27-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy25901dovetailscriberguidetool</sourceUrl>
+  </item>
+  <item>
+    <id>2788</id>
+    <code>T 25902</code>
+    <label>TROY 25902 Contour Gauge, 258mm</label>
+    <stock>491</stock>
+    <details><![CDATA[<h2>TROY 25902 Contour Gauge, 258mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>296.95</price1>
+    <tax>20</tax>
+    <barcode>4260167671383</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Marangoz Aletleri</mainCategory>
+    <category>Miter Saws</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy25902contourgauge-miter-saws-troy-4686173-27-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy25902contourgauge</sourceUrl>
+  </item>
+  <item>
+    <id>2794</id>
+    <code>T 25903</code>
+    <label>TROY 25903 Crown and Trim Angle Finder</label>
+    <stock>361</stock>
+    <details><![CDATA[<h2>TROY 25903 Crown and Trim Angle Finder</h2>]]></details>
+    <currency>TL</currency>
+    <price1>455.44</price1>
+    <tax>20</tax>
+    <barcode>4260167671376</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Marangoz Aletleri</mainCategory>
+    <category>Miter Saws</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy25903crownandtrimanglefinder-miter-saws-troy-4686186-27-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy25903crownandtrimanglefinder</sourceUrl>
+  </item>
+  <item>
+    <id>2958</id>
+    <code>T 25930</code>
+    <label>TROY 25930 Abrasive Discs and Sanding Pad Set, 101pcs.</label>
+    <stock>147</stock>
+    <details><![CDATA[<h2>TROY 25930 Abrasive Discs and Sanding Pad Set, 101pcs.</h2>]]></details>
+    <currency>TL</currency>
+    <price1>191.28</price1>
+    <tax>20</tax>
+    <barcode></barcode>
+    <brand>TROY</brand>
+    <mainCategory>Elektrikli El Aletleri</mainCategory>
+    <category>Sanding Pads</category>
+    <subCategory>Elektrikli Alet Aksesuarları</subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-25930-abrasive-discs-and-sanding-pad-set-101pcs-sanding-pads-troy-4687150-29-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-25930-abrasive-discs-and-sanding-pad-set-101pcs</sourceUrl>
+  </item>
+  <item>
+    <id>3201</id>
+    <code>T26000</code>
+    <label>TROY 26000 Akü Takviye Kablosu 12V - 24V, 35 mm², 4.5m, 400A</label>
+    <stock>40</stock>
+    <details><![CDATA[<h2>TROY 26000 Akü Takviye Kablosu 12V - 24V, 35 mm², 4.5m, 400A</h2>]]></details>
+    <currency>TL</currency>
+    <price1>4299.33</price1>
+    <tax>20</tax>
+    <barcode>4260122894277</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Battery Booster Cables</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26000-aku-takviye-kablosu-12v-24v-35-mm-45m-400a-battery-booster-cables-troy-4683672-32-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26000-aku-takviye-kablosu-12v-24v-35-mm²-45m-400a</sourceUrl>
+  </item>
+  <item>
+    <id>1852</id>
+    <code>T 26001</code>
+    <label>TROY 26001 Battery Booster Cable 25mm², 3.5m, For Minibusses</label>
+    <stock>49</stock>
+    <details><![CDATA[<h2>TROY 26001 Battery Booster Cable 25mm², 3.5m, For Minibusses</h2>]]></details>
+    <currency>TL</currency>
+    <price1>2441.15</price1>
+    <tax>20</tax>
+    <barcode>4260122898442</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Battery Booster Cables</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26001-aku-takviye-kablosu-25mm-35m-minibus-icin-battery-booster-cables-troy-4686110-18-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26001-aku-takviye-kablosu-25mm-35m-minibus-icin</sourceUrl>
+  </item>
+  <item>
+    <id>1805</id>
+    <code>T 26002</code>
+    <label>TROY 26002 Universal Pulley, 1-2Ton</label>
+    <stock>27</stock>
+    <details><![CDATA[<h2>TROY 26002 Universal Pulley, 1-2Ton</h2>]]></details>
+    <currency>TL</currency>
+    <price1>4809.42</price1>
+    <tax>20</tax>
+    <barcode>4260122897476</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Universal Pulleys</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26002-gerdirme-cektirme-2-ton-universal-pulleys-troy-4686054-18-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26002-gerdirme-cektirme-2-ton</sourceUrl>
+  </item>
+  <item>
+    <id>1513</id>
+    <code>T 26004</code>
+    <label>TROY 26004 Battery Booster Cable Clamp (Pair)</label>
+    <stock>1444</stock>
+    <details><![CDATA[<h2>TROY 26004 Battery Booster Cable Clamp (Pair)</h2>]]></details>
+    <currency>TL</currency>
+    <price1>71.05</price1>
+    <tax>20</tax>
+    <barcode></barcode>
+    <brand>TROY</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Battery Booster Cables</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26004-aku-takviye-kablo-masasi-cift-olarak-satilir-battery-booster-cables-troy-4686099-15-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26004-aku-takviye-kablo-masasi-cift-olarak-satilir</sourceUrl>
+  </item>
+  <item>
+    <id>1511</id>
+    <code>T 26005</code>
+    <label>TROY 26005 Battery Booster Cable Clamp (Pair)</label>
+    <stock>656</stock>
+    <details><![CDATA[<h2>TROY 26005 Battery Booster Cable Clamp (Pair)</h2>]]></details>
+    <currency>TL</currency>
+    <price1>87.44</price1>
+    <tax>20</tax>
+    <barcode></barcode>
+    <brand>TROY</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Battery Booster Cables</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26005-aku-takviye-kablo-masasi-cift-olarak-satilir-battery-booster-cables-troy-4683809-15-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26005-aku-takviye-kablo-masasi-cift-olarak-satilir</sourceUrl>
+  </item>
+  <item>
+    <id>257</id>
+    <code>T 26015</code>
+    <label>TROY 26015 Mini Work Light</label>
+    <stock>1158</stock>
+    <details><![CDATA[<h2>TROY 26015 Mini Work Light</h2>]]></details>
+    <currency>TL</currency>
+    <price1>104.10</price1>
+    <tax>20</tax>
+    <barcode>4260167670645</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Aydınlatma</mainCategory>
+    <category>Work Lights</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26015-mini-led-calisma-lambasi-work-lights-troy-4686065-25-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26015-mini-led-calisma-lambasi</sourceUrl>
+  </item>
+  <item>
+    <id>125</id>
+    <code>T 26100</code>
+    <label>TROY 26100 Socket Set 40 Pcs, Metric</label>
+    <stock>10</stock>
+    <details><![CDATA[<h2>TROY 26100 Socket Set 40 Pcs, Metric</h2>]]></details>
+    <currency>TL</currency>
+    <price1>1931.06</price1>
+    <tax>20</tax>
+    <barcode>4260122895960</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Socket Wrench Set</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26100-lokma-anahtar-takimi-40-parca-metrik-socket-wrench-set-troy-4682652-12-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26100-lokma-anahtar-takimi-40-parca-metrik</sourceUrl>
+  </item>
+  <item>
+    <id>124</id>
+    <code>T 26101</code>
+    <label>TROY 26101 Socket Set 94 Pcs, Metric</label>
+    <stock>7</stock>
+    <details><![CDATA[<h2>TROY 26101 Socket Set 94 Pcs, Metric</h2>]]></details>
+    <currency>TL</currency>
+    <price1>6084.65</price1>
+    <tax>20</tax>
+    <barcode>4260122895977</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Socket Wrench Set</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26101-lokma-anahtar-takimi-94-parca-metrik-socket-wrench-set-troy-4687173-12-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26101-lokma-anahtar-takimi-94-parca-metrik</sourceUrl>
+  </item>
+  <item>
+    <id>3202</id>
+    <code>T26102</code>
+    <label>TROY 26102 Lokma Anahtar Takımı, 108 Parça, Metrik</label>
+    <stock>25</stock>
+    <details><![CDATA[<h2>TROY 26102 Lokma Anahtar Takımı, 108 Parça, Metrik</h2>]]></details>
+    <currency>TL</currency>
+    <price1>7505.61</price1>
+    <tax>20</tax>
+    <barcode>4260122895984</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Socket Wrench Set</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26102-lokma-anahtar-takimi-108-parca-metrik-3202-socket-wrench-set-troy-4683685-32-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26102-lokma-anahtar-takimi-108-parca-metrik-3202</sourceUrl>
+  </item>
+  <item>
+    <id>2868</id>
+    <code>T26104</code>
+    <label>TROY 26104 Lokma Anahtar Takımı, 219 Parça</label>
+    <stock>25</stock>
+    <details><![CDATA[<h2>TROY 26104 Lokma Anahtar Takımı, 219 Parça</h2>]]></details>
+    <currency>TL</currency>
+    <price1>17707.41</price1>
+    <tax>20</tax>
+    <barcode>4260167671260</barcode>
+    <brand>TROY</brand>
+    <mainCategory>El Aletleri</mainCategory>
+    <category>Combination Tool Sets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26104-lokma-anahtar-takimi-219-parca-2868-combination-tool-sets-troy-4683689-28-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26104-lokma-anahtar-takimi-219-parca-2868</sourceUrl>
+  </item>
+  <item>
+    <id>47</id>
+    <code>T 26111</code>
+    <label>TROY 26111 1/2” Socket, 12mm-Ø16,5mm-L:50mm</label>
+    <stock>269</stock>
+    <details><![CDATA[<h2>TROY 26111 1/2” Socket, 12mm-Ø16,5mm-L:50mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>41.64</price1>
+    <tax>20</tax>
+    <barcode>4260122896547</barcode>
+    <brand>KAMPANYA</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26111-12-lokma-olcu-12mm-165mm-uzunluk-50mm-sockets-kampanya-4676304-47-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26111-12-lokma-olcu-12mm-165mm-uzunluk-50mm</sourceUrl>
+  </item>
+  <item>
+    <id>44</id>
+    <code>T 26113</code>
+    <label>TROY 26113 1/2” Socket, 14mm-Ø19,5mm-L50mm</label>
+    <stock>138</stock>
+    <details><![CDATA[<h2>TROY 26113 1/2” Socket, 14mm-Ø19,5mm-L50mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>41.64</price1>
+    <tax>20</tax>
+    <barcode>4260122896561</barcode>
+    <brand>KAMPANYA</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26113-12-lokma-olcu-14mm-195mm-uzunluk-50mm-sockets-kampanya-4678253-44-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26113-12-lokma-olcu-14mm-195mm-uzunluk-50mm</sourceUrl>
+  </item>
+  <item>
+    <id>66</id>
+    <code>T 26118</code>
+    <label>TROY 26118 Extension Arm, 1/2-Ø21,8-L125mm</label>
+    <stock>10</stock>
+    <details><![CDATA[<h2>TROY 26118 Extension Arm, 1/2-Ø21,8-L125mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>163.96</price1>
+    <tax>20</tax>
+    <barcode>4260122896615</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26118-uzatma-kollari-olcu-12-218-uzunluk-125mm-sockets-troy-4681688-66-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26118-uzatma-kollari-olcu-12-218-uzunluk-125mm</sourceUrl>
+  </item>
+  <item>
+    <id>1769</id>
+    <code>T 26119</code>
+    <label>TROY 26119 Extension Arm, 1/2-Ø21,8-L250mm</label>
+    <stock>191</stock>
+    <details><![CDATA[<h2>TROY 26119 Extension Arm, 1/2-Ø21,8-L250mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>342.49</price1>
+    <tax>20</tax>
+    <barcode>4260122896622</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26119-uzatma-kollari-olcu-12-218-uzunluk-250mm-sockets-troy-4681438-17-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26119-uzatma-kollari-olcu-12-218-uzunluk-250mm</sourceUrl>
+  </item>
+  <item>
+    <id>92</id>
+    <code>T 26120</code>
+    <label>TROY 26120 Reversible Ratchet Handle 1/4"</label>
+    <stock>7</stock>
+    <details><![CDATA[<h2>TROY 26120 Reversible Ratchet Handle 1/4&quot;</h2>]]></details>
+    <currency>TL</currency>
+    <price1>473.66</price1>
+    <tax>20</tax>
+    <barcode>4260122895991</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26120-circir-kol-olcu-14-sockets-troy-4672308-92-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26120-circir-kol-olcu-14</sourceUrl>
+  </item>
+  <item>
+    <id>26</id>
+    <code>T 26121</code>
+    <label>TROY 26121 Reversible Ratchet Handle 3/8"</label>
+    <stock>30</stock>
+    <details><![CDATA[<h2>TROY 26121 Reversible Ratchet Handle 3/8&quot;</h2>]]></details>
+    <currency>TL</currency>
+    <price1>750.56</price1>
+    <tax>20</tax>
+    <barcode>4260122896004</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26121-circir-kol-olcu-38-sockets-troy-4681547-26-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26121-circir-kol-olcu-38</sourceUrl>
+  </item>
+  <item>
+    <id>25</id>
+    <code>T 26122</code>
+    <label>TROY 26122 Reversible Ratchet Handle 1/2"</label>
+    <stock>18</stock>
+    <details><![CDATA[<h2>TROY 26122 Reversible Ratchet Handle 1/2&quot;</h2>]]></details>
+    <currency>TL</currency>
+    <price1>1009.25</price1>
+    <tax>20</tax>
+    <barcode>4260122896011</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26122-circir-kol-olcu-12-sockets-troy-4628793-25-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26122-circir-kol-olcu-12</sourceUrl>
+  </item>
+  <item>
+    <id>91</id>
+    <code>T 26123</code>
+    <label>TROY 26123 Sliding T-Bar, 3/8" H:32mm L:165mm</label>
+    <stock>95</stock>
+    <details><![CDATA[<h2>TROY 26123 Sliding T-Bar, 3/8&quot; H:32mm L:165mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>236.83</price1>
+    <tax>20</tax>
+    <barcode>4260122896639</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26123-kayar-soketli-kol-38-h32mm-l165mm-sockets-troy-4675604-91-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26123-kayar-soketli-kol-38-h32mm-l165mm</sourceUrl>
+  </item>
+  <item>
+    <id>89</id>
+    <code>T 26127</code>
+    <label>TROY 26127 Universal Joint, 1/4", L38mm</label>
+    <stock>453</stock>
+    <details><![CDATA[<h2>TROY 26127 Universal Joint, 1/4&quot;, L38mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>87.44</price1>
+    <tax>20</tax>
+    <barcode>4260122896677</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26127-kardan-mafsal-olcu-14-uzunluk-380mm-sockets-troy-4674726-89-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26127-kardan-mafsal-olcu-14-uzunluk-380mm</sourceUrl>
+  </item>
+  <item>
+    <id>28</id>
+    <code>T 26128</code>
+    <label>TROY 26128 Universal Joint, 3/8", L55mm</label>
+    <stock>88</stock>
+    <details><![CDATA[<h2>TROY 26128 Universal Joint, 3/8&quot;, L55mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>109.31</price1>
+    <tax>20</tax>
+    <barcode>4260122896684</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26128-kardan-mafsal-olcu-38-uzunluk-550mm-sockets-troy-4662356-28-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26128-kardan-mafsal-olcu-38-uzunluk-550mm</sourceUrl>
+  </item>
+  <item>
+    <id>29</id>
+    <code>T 26129</code>
+    <label>TROY 26129 Universal Joint, 1/2", L73mm</label>
+    <stock>147</stock>
+    <details><![CDATA[<h2>TROY 26129 Universal Joint, 1/2&quot;, L73mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>185.82</price1>
+    <tax>20</tax>
+    <barcode>4260122896691</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26129-kardan-mafsal-olcu-12-uzunluk-730mm-sockets-troy-4681404-29-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26129-kardan-mafsal-olcu-12-uzunluk-730mm</sourceUrl>
+  </item>
+  <item>
+    <id>2768</id>
+    <code>T 26131</code>
+    <label>TROY 26131 Hızlı Bırakmalı Cırcır Lokma Kolu, 6.5-22mm</label>
+    <stock>15</stock>
+    <details><![CDATA[<h2>TROY 26131 Hızlı Bırakmalı Cırcır Lokma Kolu, 6.5-22mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>874.44</price1>
+    <tax>20</tax>
+    <barcode>4260122890323</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Havalı Aletler</mainCategory>
+    <category>Air Ratchet Wrenches</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26131-circir-kol-65-22mm-air-ratchet-wrenches-troy-4674959-27-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26131-circir-kol-65-22mm</sourceUrl>
+  </item>
+  <item>
+    <id>865</id>
+    <code>T 26132</code>
+    <label>TROY 26132 Power Extention Bar Set, 3 Pcs</label>
+    <stock>73</stock>
+    <details><![CDATA[<h2>TROY 26132 Power Extention Bar Set, 3 Pcs</h2>]]></details>
+    <currency>TL</currency>
+    <price1>193.11</price1>
+    <tax>20</tax>
+    <barcode>4260167671116</barcode>
+    <brand>TROY</brand>
+    <mainCategory>El Aletleri</mainCategory>
+    <category>Bits Holder</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26132-power-extention-bar-set-3-pcs-bits-holder-troy-4681179-86-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26132-power-extention-bar-set-3-pcs</sourceUrl>
+  </item>
+  <item>
+    <id>2276</id>
+    <code>T 26133</code>
+    <label>TROY 26133 Magnetic Nut Drive, 1/4", 8 Pcs</label>
+    <stock>55</stock>
+    <details><![CDATA[<h2>TROY 26133 Magnetic Nut Drive, 1/4&quot;, 8 Pcs</h2>]]></details>
+    <currency>TL</currency>
+    <price1>380.75</price1>
+    <tax>20</tax>
+    <barcode>4260167671123</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26133-magnetic-nut-drive-14-8-pcs-sockets-troy-4681667-22-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26133-magnetic-nut-drive-14-8-pcs</sourceUrl>
+  </item>
+  <item>
+    <id>20</id>
+    <code>T 26134</code>
+    <label>TROY 26134 Universal Joint, 3/8", L:60 cm</label>
+    <stock>101</stock>
+    <details><![CDATA[<h2>TROY 26134 Universal Joint, 3/8&quot;, L:60 cm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>1275.22</price1>
+    <tax>20</tax>
+    <barcode>4260167671307</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26134-universal-joint-38-l60-cm-sockets-troy-4678512-20-O.png</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26134-universal-joint-38-l60-cm</sourceUrl>
+  </item>
+  <item>
+    <id>2255</id>
+    <code>T 26135</code>
+    <label>TROY 26135 Radiator Spud Wrench, 1/2" Drive</label>
+    <stock>79</stock>
+    <details><![CDATA[<h2>TROY 26135 Radiator Spud Wrench, 1/2&quot; Drive</h2>]]></details>
+    <currency>TL</currency>
+    <price1>437.22</price1>
+    <tax>20</tax>
+    <barcode>4260167671314</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Socket and Spanner Sets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26135-radiator-spud-wrench-12-drive-socket-and-spanner-sets-troy-4681938-22-O.png</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26135-radiator-spud-wrench-12-drive</sourceUrl>
+  </item>
+  <item>
+    <id>1877</id>
+    <code>T 26136</code>
+    <label>TROY 26136 Adapter Set, 3Pcs</label>
+    <stock>72</stock>
+    <details><![CDATA[<h2>TROY 26136 Adapter Set, 3Pcs</h2>]]></details>
+    <currency>TL</currency>
+    <price1>273.26</price1>
+    <tax>20</tax>
+    <barcode>4260167671321</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26136-adapter-set-3pcs-sockets-troy-4682103-18-O.png</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26136-adapter-set-3pcs</sourceUrl>
+  </item>
+  <item>
+    <id>1866</id>
+    <code>T 26139</code>
+    <label>TROY 26137 1/2" Drive Socket Set, 12Pcs</label>
+    <stock>26</stock>
+    <details><![CDATA[<h2>TROY 26137 1/2&quot; Drive Socket Set, 12Pcs</h2>]]></details>
+    <currency>TL</currency>
+    <price1>4117.16</price1>
+    <tax>20</tax>
+    <barcode>4260122895969</barcode>
+    <brand>TROY</brand>
+    <mainCategory>El Aletleri</mainCategory>
+    <category>Combination Tool Sets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26139-22pcs-bmw-wheel-nuts-socket-set-combination-tool-sets-troy-4627267-18-O.png</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26139-22pcs-bmw-wheel-nuts-socket-set</sourceUrl>
+  </item>
+  <item>
+    <id>1865</id>
+    <code>T 26140</code>
+    <label>TROY 26137 1/2" Drive Socket Set, 12Pcs</label>
+    <stock>4</stock>
+    <details><![CDATA[<h2>TROY 26137 1/2&quot; Drive Socket Set, 12Pcs</h2>]]></details>
+    <currency>TL</currency>
+    <price1>4117.16</price1>
+    <tax>20</tax>
+    <barcode>4260122897032</barcode>
+    <brand>TROY</brand>
+    <mainCategory>El Aletleri</mainCategory>
+    <category>Combination Tool Sets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26140-2017004-22pc-audi-wheel-nuts-socket-set-combination-tool-sets-troy-4627266-18-O.png</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26140-2017004-22pc-audi-wheel-nuts-socket-set</sourceUrl>
+  </item>
+  <item>
+    <id>88</id>
+    <code>T 26141</code>
+    <label>TROY 26141 1/4” Socket, 4mm-Ø14,5mm-L22mm</label>
+    <stock>328</stock>
+    <details><![CDATA[<h2>TROY 26141 1/4” Socket, 4mm-Ø14,5mm-L22mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>7.81</price1>
+    <tax>20</tax>
+    <barcode>4260122896028</barcode>
+    <brand>KAMPANYA</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26141-14-lokma-olcu-4mm-cap-118mm-uzunluk-25mm-sockets-kampanya-4678518-88-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26141-14-lokma-olcu-4mm-cap-118mm-uzunluk-25mm</sourceUrl>
+  </item>
+  <item>
+    <id>41</id>
+    <code>T 26142</code>
+    <label>TROY 26142 1/4” Socket, 4,5mm-Ø11,8mm-L25mm</label>
+    <stock>351</stock>
+    <details><![CDATA[<h2>TROY 26142 1/4” Socket, 4,5mm-Ø11,8mm-L25mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>7.81</price1>
+    <tax>20</tax>
+    <barcode>4260122896035</barcode>
+    <brand>KAMPANYA</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26142-14-lokma-olcu-45mm-cap-118mm-uzunluk-25mm-sockets-kampanya-4678514-41-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26142-14-lokma-olcu-45mm-cap-118mm-uzunluk-25mm</sourceUrl>
+  </item>
+  <item>
+    <id>40</id>
+    <code>T 26143</code>
+    <label>TROY 26143 1/4” Socket, 5mm-Ø11,8mm-L25mm</label>
+    <stock>302</stock>
+    <details><![CDATA[<h2>TROY 26143 1/4” Socket, 5mm-Ø11,8mm-L25mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>7.81</price1>
+    <tax>20</tax>
+    <barcode>4260122896042</barcode>
+    <brand>KAMPANYA</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26143-14-lokma-olcu-50mm-cap-118mm-uzunluk-25mm-sockets-kampanya-4673306-40-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26143-14-lokma-olcu-50mm-cap-118mm-uzunluk-25mm</sourceUrl>
+  </item>
+  <item>
+    <id>39</id>
+    <code>T 26144</code>
+    <label>TROY 26144 1/4” Socket, 5,5mm-Ø11,8mm-L25mm</label>
+    <stock>62</stock>
+    <details><![CDATA[<h2>TROY 26144 1/4” Socket, 5,5mm-Ø11,8mm-L25mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>7.81</price1>
+    <tax>20</tax>
+    <barcode>4260122896059</barcode>
+    <brand>KAMPANYA</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26144-14-lokma-olcu-55mm-cap-118mm-uzunluk-25mm-sockets-kampanya-4661882-39-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26144-14-lokma-olcu-55mm-cap-118mm-uzunluk-25mm</sourceUrl>
+  </item>
+  <item>
+    <id>38</id>
+    <code>T 26145</code>
+    <label>TROY 26145 1/4” Socket, 6mm-Ø11,8mm-L25mm</label>
+    <stock>191</stock>
+    <details><![CDATA[<h2>TROY 26145 1/4” Socket, 6mm-Ø11,8mm-L25mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>7.81</price1>
+    <tax>20</tax>
+    <barcode>4260122896066</barcode>
+    <brand>KAMPANYA</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26145-14-lokma-olcu-60mm-cap-118mm-uzunluk-25mm-sockets-kampanya-4677123-38-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26145-14-lokma-olcu-60mm-cap-118mm-uzunluk-25mm</sourceUrl>
+  </item>
+  <item>
+    <id>35</id>
+    <code>T 26148</code>
+    <label>TROY 26148 1/4” Socket, 9mm-Ø12,8mm-L25mm</label>
+    <stock>136</stock>
+    <details><![CDATA[<h2>TROY 26148 1/4” Socket, 9mm-Ø12,8mm-L25mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>7.81</price1>
+    <tax>20</tax>
+    <barcode>4260122896097</barcode>
+    <brand>KAMPANYA</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26148-14-lokma-olcu-90mm-cap-128mm-uzunluk-25mm-sockets-kampanya-4677122-35-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26148-14-lokma-olcu-90mm-cap-128mm-uzunluk-25mm</sourceUrl>
+  </item>
+  <item>
+    <id>30</id>
+    <code>T 26150</code>
+    <label>TROY 26150 1/4” Socket, 11mm-Ø15,8mm-L25mm</label>
+    <stock>215</stock>
+    <details><![CDATA[<h2>TROY 26150 1/4” Socket, 11mm-Ø15,8mm-L25mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>8.85</price1>
+    <tax>20</tax>
+    <barcode>4260122896110</barcode>
+    <brand>KAMPANYA</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26150-14-lokma-olcu-110mm-cap-158mm-uzunluk-25mm-sockets-kampanya-4677120-30-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26150-14-lokma-olcu-110mm-cap-158mm-uzunluk-25mm</sourceUrl>
+  </item>
+  <item>
+    <id>33</id>
+    <code>T 26153</code>
+    <label>TROY 26153 1/4” Socket, 14mm-Ø19,8mm-L25mm</label>
+    <stock>107</stock>
+    <details><![CDATA[<h2>TROY 26153 1/4” Socket, 14mm-Ø19,8mm-L25mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>13.01</price1>
+    <tax>20</tax>
+    <barcode>4260122896141</barcode>
+    <brand>KAMPANYA</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26153-14-lokma-olcu-14mm-cap-198mm-uzunluk-25mm-sockets-kampanya-4677121-33-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26153-14-lokma-olcu-14mm-cap-198mm-uzunluk-25mm</sourceUrl>
+  </item>
+  <item>
+    <id>1863</id>
+    <code>T 26155</code>
+    <label>TROY 26155 Stud Extractor Set, 4Pcs 1/2"Dr.</label>
+    <stock>22</stock>
+    <details><![CDATA[<h2>TROY 26155 Stud Extractor Set, 4Pcs 1/2&quot;Dr.</h2>]]></details>
+    <currency>TL</currency>
+    <price1>1297.09</price1>
+    <tax>20</tax>
+    <barcode></barcode>
+    <brand>TROY</brand>
+    <mainCategory>El Aletleri</mainCategory>
+    <category>Combination Tool Sets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy26155studextractorset4pcs12dr-combination-tool-sets-troy-4681554-18-O.png</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy26155studextractorset4pcs1/2dr</sourceUrl>
+  </item>
+  <item>
+    <id>2740</id>
+    <code>T 26157</code>
+    <label>TROY 26157 Wheel Nut Set, 1/2“ Dr. 3 pcs</label>
+    <stock>15</stock>
+    <details><![CDATA[<h2>TROY 26157 Wheel Nut Set, 1/2“ Dr. 3 pcs</h2>]]></details>
+    <currency>TL</currency>
+    <price1>816.14</price1>
+    <tax>20</tax>
+    <barcode></barcode>
+    <brand>TROY</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26157-jant-lokma-takimi-1/troy26157wheelnutset12dr-sockets-troy-4665485-27-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy26157wheelnutset1/2dr</sourceUrl>
+  </item>
+  <item>
+    <id>2927</id>
+    <code>T 26158</code>
+    <label>TROY 26158 Push-Through Reversible Ratchet Handle, 1/2"</label>
+    <stock>18</stock>
+    <details><![CDATA[<h2>TROY 26158 Push-Through Reversible Ratchet Handle, 1/2&quot;</h2>]]></details>
+    <currency>TL</currency>
+    <price1>683.16</price1>
+    <tax>20</tax>
+    <barcode></barcode>
+    <brand>TROY</brand>
+    <mainCategory>Havalı Aletler</mainCategory>
+    <category>Air Ratchet Wrenches</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26158-gecmeli-circir-kolu-1/troy-26158-push-through-reversible-ratchet-handle-12-air-ratchet-wrenches-troy-4675034-29-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26158-push-through-reversible-ratchet-handle-1/2</sourceUrl>
+  </item>
+  <item>
+    <id>2954</id>
+    <code>T 26159</code>
+    <label>TROY 26159 Flexible Extension for Sockets 1/2"</label>
+    <stock>75</stock>
+    <details><![CDATA[<h2>TROY 26159 Flexible Extension for Sockets 1/2&quot;</h2>]]></details>
+    <currency>TL</currency>
+    <price1>728.70</price1>
+    <tax>20</tax>
+    <barcode></barcode>
+    <brand>TROY</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26159-flexible-extension-for-sockets-12-sockets-troy-4681841-29-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26159-flexible-extension-for-sockets-1/2</sourceUrl>
+  </item>
+  <item>
+    <id>87</id>
+    <code>T 26160</code>
+    <label>TROY 26160 3/8” Socket, 6mm-Ø16,8mm-L28mm</label>
+    <stock>373</stock>
+    <details><![CDATA[<h2>TROY 26160 3/8” Socket, 6mm-Ø16,8mm-L28mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>13.01</price1>
+    <tax>20</tax>
+    <barcode>4260122896158</barcode>
+    <brand>KAMPANYA</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26160-38-lokma-olcu-6mm-cap-168-uzunluk-28mm-sockets-kampanya-4671865-87-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26160-38-lokma-olcu-6mm-cap-168-uzunluk-28mm</sourceUrl>
+  </item>
+  <item>
+    <id>65</id>
+    <code>T 26161</code>
+    <label>TROY 26161 3/8” Socket, 7mm-Ø16,8mm-L28mm</label>
+    <stock>386</stock>
+    <details><![CDATA[<h2>TROY 26161 3/8” Socket, 7mm-Ø16,8mm-L28mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>13.01</price1>
+    <tax>20</tax>
+    <barcode>4260122896165</barcode>
+    <brand>KAMPANYA</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26161-38-lokma-olcu-7mm-cap-168-uzunluk-28mm-sockets-kampanya-4671864-65-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26161-38-lokma-olcu-7mm-cap-168-uzunluk-28mm</sourceUrl>
+  </item>
+  <item>
+    <id>64</id>
+    <code>T 26162</code>
+    <label>TROY 26162 3/8” Socket, 8mm-Ø16,8mm-L28mm</label>
+    <stock>191</stock>
+    <details><![CDATA[<h2>TROY 26162 3/8” Socket, 8mm-Ø16,8mm-L28mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>13.01</price1>
+    <tax>20</tax>
+    <barcode>4260122896172</barcode>
+    <brand>KAMPANYA</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26162-38-lokma-olcu-8mm-cap-168-uzunluk-28mm-sockets-kampanya-4671863-64-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26162-38-lokma-olcu-8mm-cap-168-uzunluk-28mm</sourceUrl>
+  </item>
+  <item>
+    <id>63</id>
+    <code>T 26163</code>
+    <label>TROY 26163 3/8” Socket, 9mm-Ø16,8mm-L28mm</label>
+    <stock>369</stock>
+    <details><![CDATA[<h2>TROY 26163 3/8” Socket, 9mm-Ø16,8mm-L28mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>13.01</price1>
+    <tax>20</tax>
+    <barcode>4260122896189</barcode>
+    <brand>KAMPANYA</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26163-38-lokma-olcu-9mm-cap-168-uzunluk-28mm-sockets-kampanya-4671862-63-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26163-38-lokma-olcu-9mm-cap-168-uzunluk-28mm</sourceUrl>
+  </item>
+  <item>
+    <id>61</id>
+    <code>T 26165</code>
+    <label>TROY 26165 3/8” Socket, 11mm-Ø16,8mm-L28mm</label>
+    <stock>343</stock>
+    <details><![CDATA[<h2>TROY 26165 3/8” Socket, 11mm-Ø16,8mm-L28mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>13.01</price1>
+    <tax>20</tax>
+    <barcode>4260122896202</barcode>
+    <brand>KAMPANYA</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26165-38-lokma-olcu-11mm-cap-168-uzunluk-28mm-sockets-kampanya-4672393-61-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26165-38-lokma-olcu-11mm-cap-168-uzunluk-28mm</sourceUrl>
+  </item>
+  <item>
+    <id>60</id>
+    <code>T 26166</code>
+    <label>TROY 26166 3/8” Socket, 12mm-Ø16,8mm-L28mm</label>
+    <stock>229</stock>
+    <details><![CDATA[<h2>TROY 26166 3/8” Socket, 12mm-Ø16,8mm-L28mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>13.01</price1>
+    <tax>20</tax>
+    <barcode>4260122896219</barcode>
+    <brand>KAMPANYA</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26166-38-lokma-olcu-12mm-cap-168-uzunluk-28mm-sockets-kampanya-4672392-60-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26166-38-lokma-olcu-12mm-cap-168-uzunluk-28mm</sourceUrl>
+  </item>
+  <item>
+    <id>58</id>
+    <code>T 26168</code>
+    <label>TROY 26168 3/8” Socket, 14mm-Ø19,8mm-L28mm</label>
+    <stock>216</stock>
+    <details><![CDATA[<h2>TROY 26168 3/8” Socket, 14mm-Ø19,8mm-L28mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>15.09</price1>
+    <tax>20</tax>
+    <barcode>4260122896233</barcode>
+    <brand>KAMPANYA</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26168-38-lokma-olcu-14mm-cap-198-uzunluk-28mm-sockets-kampanya-4671858-58-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26168-38-lokma-olcu-14mm-cap-198-uzunluk-28mm</sourceUrl>
+  </item>
+  <item>
+    <id>57</id>
+    <code>T 26169</code>
+    <label>TROY 26169 3/8” Socket, 15mm-Ø21,8mm-L28mm</label>
+    <stock>206</stock>
+    <details><![CDATA[<h2>TROY 26169 3/8” Socket, 15mm-Ø21,8mm-L28mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>15.09</price1>
+    <tax>20</tax>
+    <barcode>4260122896240</barcode>
+    <brand>KAMPANYA</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26169-38-lokma-olcu-15mm-cap-218-uzunluk-28mm-sockets-kampanya-4671857-57-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26169-38-lokma-olcu-15mm-cap-218-uzunluk-28mm</sourceUrl>
+  </item>
+  <item>
+    <id>55</id>
+    <code>T 26170</code>
+    <label>TROY 26170 3/8” Socket, 16mm-Ø21,8mm-L28mm</label>
+    <stock>298</stock>
+    <details><![CDATA[<h2>TROY 26170 3/8” Socket, 16mm-Ø21,8mm-L28mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>15.09</price1>
+    <tax>20</tax>
+    <barcode>4260122896257</barcode>
+    <brand>KAMPANYA</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26170-38-lokma-olcu-16mm-cap-218-uzunluk-28mm-sockets-kampanya-4672390-55-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26170-38-lokma-olcu-16mm-cap-218-uzunluk-28mm</sourceUrl>
+  </item>
+  <item>
+    <id>56</id>
+    <code>T 26171</code>
+    <label>TROY 26171 3/8” Socket, 17mm-Ø23,8mm-L30mm</label>
+    <stock>27</stock>
+    <details><![CDATA[<h2>TROY 26171 3/8” Socket, 17mm-Ø23,8mm-L30mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>19.26</price1>
+    <tax>20</tax>
+    <barcode>4260122896264</barcode>
+    <brand>KAMPANYA</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26171-38-lokma-olcu-17mm-cap-238-uzunluk-30mm-sockets-kampanya-4672391-56-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26171-38-lokma-olcu-17mm-cap-238-uzunluk-30mm</sourceUrl>
+  </item>
+  <item>
+    <id>54</id>
+    <code>T 26172</code>
+    <label>TROY 26172 3/8” Socket, 18mm-Ø25,8mm-L30mm</label>
+    <stock>327</stock>
+    <details><![CDATA[<h2>TROY 26172 3/8” Socket, 18mm-Ø25,8mm-L30mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>22.38</price1>
+    <tax>20</tax>
+    <barcode>4260122896271</barcode>
+    <brand>KAMPANYA</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26172-38-lokma-olcu-18mm-cap-258-uzunluk-30mm-sockets-kampanya-4672389-54-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26172-38-lokma-olcu-18mm-cap-258-uzunluk-30mm</sourceUrl>
+  </item>
+  <item>
+    <id>53</id>
+    <code>T 26173</code>
+    <label>TROY 26173 3/8” Socket, 19mm-Ø25,8mm-L30mm</label>
+    <stock>11</stock>
+    <details><![CDATA[<h2>TROY 26173 3/8” Socket, 19mm-Ø25,8mm-L30mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>22.38</price1>
+    <tax>20</tax>
+    <barcode>4260122896288</barcode>
+    <brand>KAMPANYA</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26173-38-lokma-olcu-19mm-cap-258-uzunluk-30mm-sockets-kampanya-4675603-53-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26173-38-lokma-olcu-19mm-cap-258-uzunluk-30mm</sourceUrl>
+  </item>
+  <item>
+    <id>52</id>
+    <code>T 26174</code>
+    <label>TROY 26174 3/8” Socket, 20mm-Ø27,8mm-L30mm</label>
+    <stock>377</stock>
+    <details><![CDATA[<h2>TROY 26174 3/8” Socket, 20mm-Ø27,8mm-L30mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>26.55</price1>
+    <tax>20</tax>
+    <barcode>4260122896295</barcode>
+    <brand>KAMPANYA</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26174-38-lokma-olcu-20mm-cap-278-uzunluk-30mm-sockets-kampanya-4681271-52-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26174-38-lokma-olcu-20mm-cap-278-uzunluk-30mm</sourceUrl>
+  </item>
+  <item>
+    <id>51</id>
+    <code>T 26175</code>
+    <label>TROY 26175 3/8” Socket, 21mm-Ø27,8mm-L30mm</label>
+    <stock>388</stock>
+    <details><![CDATA[<h2>TROY 26175 3/8” Socket, 21mm-Ø27,8mm-L30mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>26.55</price1>
+    <tax>20</tax>
+    <barcode>4260122896301</barcode>
+    <brand>KAMPANYA</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26175-38-lokma-olcu-21mm-cap-278-uzunluk-30mm-sockets-kampanya-4671852-51-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26175-38-lokma-olcu-21mm-cap-278-uzunluk-30mm</sourceUrl>
+  </item>
+  <item>
+    <id>50</id>
+    <code>T 26176</code>
+    <label>TROY 26176 3/8” Socket, 22mm-Ø29,8mm-L32mm</label>
+    <stock>226</stock>
+    <details><![CDATA[<h2>TROY 26176 3/8” Socket, 22mm-Ø29,8mm-L32mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>28.63</price1>
+    <tax>20</tax>
+    <barcode>4260122896318</barcode>
+    <brand>KAMPANYA</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26176-38-lokma-olcu-22mm-cap-298-uzunluk-32mm-sockets-kampanya-4671851-50-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26176-38-lokma-olcu-22mm-cap-298-uzunluk-32mm</sourceUrl>
+  </item>
+  <item>
+    <id>49</id>
+    <code>T 26177</code>
+    <label>TROY 26177 3/8” Socket, 24mm-Ø29,8mm-L32mm</label>
+    <stock>241</stock>
+    <details><![CDATA[<h2>TROY 26177 3/8” Socket, 24mm-Ø29,8mm-L32mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>33.83</price1>
+    <tax>20</tax>
+    <barcode>4260122896325</barcode>
+    <brand>KAMPANYA</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26177-38-lokma-olcu-24mm-cap-298-uzunluk-32mm-sockets-kampanya-4681270-49-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26177-38-lokma-olcu-24mm-cap-298-uzunluk-32mm</sourceUrl>
+  </item>
+  <item>
+    <id>85</id>
+    <code>T 26181</code>
+    <label>TROY 26181 1/2" Socket, 9mm-Ø21,8mm-L38mm</label>
+    <stock>30</stock>
+    <details><![CDATA[<h2>TROY 26181 1/2&quot; Socket, 9mm-Ø21,8mm-L38mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>20.82</price1>
+    <tax>20</tax>
+    <barcode>4260122896349</barcode>
+    <brand>KAMPANYA</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26181-12-lokma-olcu-9mm-cap-218-uzunluk-38mm-sockets-kampanya-4653649-85-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26181-12-lokma-olcu-9mm-cap-218-uzunluk-38mm</sourceUrl>
+  </item>
+  <item>
+    <id>83</id>
+    <code>T 26183</code>
+    <label>TROY 26183 1/2" Socket, 11mm-Ø21,8mm-L38mm</label>
+    <stock>3</stock>
+    <details><![CDATA[<h2>TROY 26183 1/2&quot; Socket, 11mm-Ø21,8mm-L38mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>26.03</price1>
+    <tax>20</tax>
+    <barcode>4260122896363</barcode>
+    <brand>KAMPANYA</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26183-12-lokma-olcu-11mm-cap-218-uzunluk-38mm-sockets-kampanya-4653648-83-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26183-12-lokma-olcu-11mm-cap-218-uzunluk-38mm</sourceUrl>
+  </item>
+  <item>
+    <id>82</id>
+    <code>T 26184</code>
+    <label>TROY 26184 1/2" Socket, 12mm-Ø21,8mm-L38mm</label>
+    <stock>163</stock>
+    <details><![CDATA[<h2>TROY 26184 1/2&quot; Socket, 12mm-Ø21,8mm-L38mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>28.63</price1>
+    <tax>20</tax>
+    <barcode>4260122896370</barcode>
+    <brand>KAMPANYA</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26184-12-lokma-olcu-12mm-cap-218-uzunluk-38mm-sockets-kampanya-4678517-82-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26184-12-lokma-olcu-12mm-cap-218-uzunluk-38mm</sourceUrl>
+  </item>
+  <item>
+    <id>71</id>
+    <code>T 26193</code>
+    <label>TROY 26193 1/2" Socket, 21mm-Ø27,8mm-L38mm</label>
+    <stock>21</stock>
+    <details><![CDATA[<h2>TROY 26193 1/2&quot; Socket, 21mm-Ø27,8mm-L38mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>57.26</price1>
+    <tax>20</tax>
+    <barcode>4260122896462</barcode>
+    <brand>KAMPANYA</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26193-12-lokma-olcu-21mm-cap-278-uzunluk-38mm-sockets-kampanya-4678515-71-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26193-12-lokma-olcu-21mm-cap-278-uzunluk-38mm</sourceUrl>
+  </item>
+  <item>
+    <id>73</id>
+    <code>T 26195</code>
+    <label>TROY 26195 1/2" Socket, 23mm-Ø31,8mm-L40mm</label>
+    <stock>48</stock>
+    <details><![CDATA[<h2>TROY 26195 1/2&quot; Socket, 23mm-Ø31,8mm-L40mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>62.46</price1>
+    <tax>20</tax>
+    <barcode>4260122896486</barcode>
+    <brand>KAMPANYA</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Sockets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26195-12-lokma-olcu-23mm-cap-318-uzunluk-40mm-sockets-kampanya-4678516-73-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26195-12-lokma-olcu-23mm-cap-318-uzunluk-40mm</sourceUrl>
+  </item>
+  <item>
+    <id>715</id>
+    <code>T 26200</code>
+    <label>TROY 26200 Hex Key Set, Torx, 9 Pcs</label>
+    <stock>223</stock>
+    <details><![CDATA[<h2>TROY 26200 Hex Key Set, Torx, 9 Pcs</h2>]]></details>
+    <currency>TL</currency>
+    <price1>437.22</price1>
+    <tax>20</tax>
+    <barcode>4260122897254</barcode>
+    <brand>TROY</brand>
+    <mainCategory>El Aletleri</mainCategory>
+    <category>Allen Keys</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26200-allen-anahtar-seti-torx-9-parca-allen-keys-troy-4683717-71-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26200-allen-anahtar-seti-torx-9-parca</sourceUrl>
+  </item>
+  <item>
+    <id>716</id>
+    <code>T 26201</code>
+    <label>TROY 26201 Hex Key Set, 9 Pcs</label>
+    <stock>59</stock>
+    <details><![CDATA[<h2>TROY 26201 Hex Key Set, 9 Pcs</h2>]]></details>
+    <currency>TL</currency>
+    <price1>386.21</price1>
+    <tax>20</tax>
+    <barcode>4260122897285</barcode>
+    <brand>TROY</brand>
+    <mainCategory>El Aletleri</mainCategory>
+    <category>Allen Keys</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26201-hex-key-set-9-pcs-allen-keys-troy-4678667-71-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26201-hex-key-set-9-pcs</sourceUrl>
+  </item>
+  <item>
+    <id>709</id>
+    <code>T 26202</code>
+    <label>TROY 26202 Hex Key Set, Torx, 11 Pcs</label>
+    <stock>104</stock>
+    <details><![CDATA[<h2>TROY 26202 Hex Key Set, Torx, 11 Pcs</h2>]]></details>
+    <currency>TL</currency>
+    <price1>637.61</price1>
+    <tax>20</tax>
+    <barcode>4260122891085</barcode>
+    <brand>TROY</brand>
+    <mainCategory>El Aletleri</mainCategory>
+    <category>Allen Keys</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26202-hex-key-set-torx-11-pcs-allen-keys-troy-4686896-70-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26202-hex-key-set-torx-11-pcs</sourceUrl>
+  </item>
+  <item>
+    <id>717</id>
+    <code>T 26220</code>
+    <label>TROY 26220 Hex Key Set, 9 Pcs</label>
+    <stock>462</stock>
+    <details><![CDATA[<h2>TROY 26220 Hex Key Set, 9 Pcs</h2>]]></details>
+    <currency>TL</currency>
+    <price1>296.95</price1>
+    <tax>20</tax>
+    <barcode>4260122897278</barcode>
+    <brand>TROY</brand>
+    <mainCategory>El Aletleri</mainCategory>
+    <category>Allen Keys</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26220-allen-anahtar-seti-duz-9-parca-allen-keys-troy-4682859-71-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26220-allen-anahtar-seti-duz-9-parca</sourceUrl>
+  </item>
+  <item>
+    <id>168</id>
+    <code>T 26900</code>
+    <label>TROY 26900 Telescoping Pick-Up Tool, w./ Guidelight</label>
+    <stock>2379</stock>
+    <details><![CDATA[<h2>TROY 26900 Telescoping Pick-Up Tool, w./ Guidelight</h2>]]></details>
+    <currency>TL</currency>
+    <price1>309.70</price1>
+    <tax>20</tax>
+    <barcode>4260122892938</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Pick-Up Tools</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26900-miknatisli-civata-toplayici-teleskopik-fenerli-pick-up-tools-troy-4683996-16-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26900-miknatisli-civata-toplayici-teleskopik-fenerli</sourceUrl>
+  </item>
+  <item>
+    <id>1725</id>
+    <code>T 26901</code>
+    <label>TROY 26901 Plastic Creeper, 910x430x110mm</label>
+    <stock>94</stock>
+    <details><![CDATA[<h2>TROY 26901 Plastic Creeper, 910x430x110mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>1561.50</price1>
+    <tax>20</tax>
+    <barcode>4260122899142</barcode>
+    <brand>KAMPANYA</brand>
+    <mainCategory>Kaldırma ve Taşıma Ekipmanları</mainCategory>
+    <category>Hand Trucks</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26901-tamirci-kizagi-910x430x110mm-hand-trucks-kampanya-4662113-17-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26901-tamirci-kizagi-910x430x110mm</sourceUrl>
+  </item>
+  <item>
+    <id>2233</id>
+    <code>T 26905</code>
+    <label>TROY 26905 Pick and Hook Set, 9 Pcs</label>
+    <stock>156</stock>
+    <details><![CDATA[<h2>TROY 26905 Pick and Hook Set, 9 Pcs</h2>]]></details>
+    <currency>TL</currency>
+    <price1>482.76</price1>
+    <tax>20</tax>
+    <barcode>4260122902187</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Delici ve Kesici Aletler</mainCategory>
+    <category>Pick and Hook Sets</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26905-pick-and-hook-set-9-pcs-pick-and-hook-sets-troy-4684328-22-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26905-pick-and-hook-set-9-pcs</sourceUrl>
+  </item>
+  <item>
+    <id>2867</id>
+    <code>T26990</code>
+    <label>TROY 26990 Motor Yağı Vakum Pompası, 12V</label>
+    <stock>254</stock>
+    <details><![CDATA[<h2>TROY 26990 Motor Yağı Vakum Pompası, 12V</h2>]]></details>
+    <currency>TL</currency>
+    <price1>1120.38</price1>
+    <tax>20</tax>
+    <barcode>4260167671161</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Otomotiv</mainCategory>
+    <category>Grease Pumps</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-26990-motor-yagi-vakum-pompasi-12v-2879-grease-pumps-troy-4413753-28-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-26990-motor-yagi-vakum-pompasi-12v-2879</sourceUrl>
+  </item>
+  <item>
+    <id>1806</id>
+    <code>T 27000</code>
+    <label>TROY 27000 Professional Caulking Gun</label>
+    <stock>90</stock>
+    <details><![CDATA[<h2>TROY 27000 Professional Caulking Gun</h2>]]></details>
+    <currency>TL</currency>
+    <price1>735.99</price1>
+    <tax>20</tax>
+    <barcode>4260122897001</barcode>
+    <brand>TROY</brand>
+    <mainCategory>İnşaat Aletleri</mainCategory>
+    <category>Caulking Guns</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-27000-profesyonel-silikon-tabancasi-caulking-guns-troy-4669098-18-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-27000-profesyonel-silikon-tabancasi</sourceUrl>
+  </item>
+  <item>
+    <id>1641</id>
+    <code>T 27001</code>
+    <label>TROY 27001 Chemical Foam Gun</label>
+    <stock>187</stock>
+    <details><![CDATA[<h2>TROY 27001 Chemical Foam Gun</h2>]]></details>
+    <currency>TL</currency>
+    <price1>823.43</price1>
+    <tax>20</tax>
+    <barcode>4260122898862</barcode>
+    <brand>TROY</brand>
+    <mainCategory>İnşaat Aletleri</mainCategory>
+    <category>Caulking Guns</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-27001-kimyasal-harc-tabancasi-caulking-guns-troy-4686512-16-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-27001-kimyasal-harc-tabancasi</sourceUrl>
+  </item>
+  <item>
+    <id>412</id>
+    <code>T 27032</code>
+    <label>TROY 27032 Metal Tube Cutter, Ø3-32mm</label>
+    <stock>60</stock>
+    <details><![CDATA[<h2>TROY 27032 Metal Tube Cutter, Ø3-32mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>510.09</price1>
+    <tax>20</tax>
+    <barcode>4260122895762</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Delici ve Kesici Aletler</mainCategory>
+    <category>Metal Tube Cutters</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-27032-metal-boru-kesici-3-32mm-metal-tube-cutters-troy-4685740-41-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-27032-metal-boru-kesici-3-32mm</sourceUrl>
+  </item>
+  <item>
+    <id>419</id>
+    <code>T 27042</code>
+    <label>TROY 27042 PVC Pipe Cutter, Ø 42mm</label>
+    <stock>511</stock>
+    <details><![CDATA[<h2>TROY 27042 PVC Pipe Cutter, Ø 42mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>260.51</price1>
+    <tax>20</tax>
+    <barcode>4260122892334</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Delici ve Kesici Aletler</mainCategory>
+    <category>PVC Pipe Cutters</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-27042-pvc-boru-kesici-42mm-pvc-pipe-cutters-troy-4683263-41-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-27042-pvc-boru-kesici--42mm</sourceUrl>
+  </item>
+  <item>
+    <id>418</id>
+    <code>T 27042-R</code>
+    <label>TROY 27042-R PVC Pipe Cutter Spare Blade, Ø 42mm</label>
+    <stock>53</stock>
+    <details><![CDATA[<h2>TROY 27042-R PVC Pipe Cutter Spare Blade, Ø 42mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>54.65</price1>
+    <tax>20</tax>
+    <barcode>4260122893973</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Delici ve Kesici Aletler</mainCategory>
+    <category>PVC Pipe Cutters</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-27042-r-pvc-boru-kesici-yedek-bicak-42mm-pvc-pipe-cutters-troy-4626480-41-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-27042-r-pvc-boru-kesici-yedek-bicak--42mm</sourceUrl>
+  </item>
+  <item>
+    <id>415</id>
+    <code>T 27043</code>
+    <label>TROY 27043 PVC Pipe Cutter, Ø 42mm</label>
+    <stock>622</stock>
+    <details><![CDATA[<h2>TROY 27043 PVC Pipe Cutter, Ø 42mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>346.13</price1>
+    <tax>20</tax>
+    <barcode>4260122897438</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Delici ve Kesici Aletler</mainCategory>
+    <category>PVC Pipe Cutters</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-27043-pvc-boru-kesici-42mm-pvc-pipe-cutters-troy-4685241-41-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-27043-pvc-boru-kesici--42mm</sourceUrl>
+  </item>
+  <item>
+    <id>2091</id>
+    <code>T 27045</code>
+    <label>TROY 27045 PVC Pipe Cutter, Ø 42mm</label>
+    <stock>177</stock>
+    <details><![CDATA[<h2>TROY 27045 PVC Pipe Cutter, Ø 42mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>582.96</price1>
+    <tax>20</tax>
+    <barcode>4260122892341</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Delici ve Kesici Aletler</mainCategory>
+    <category>PVC Pipe Cutters</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-27045-pvc-boru-kesici-42mm-pvc-pipe-cutters-troy-4682669-20-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-27045-pvc-boru-kesici--42mm</sourceUrl>
+  </item>
+  <item>
+    <id>1932</id>
+    <code>T 27047</code>
+    <label>TROY 27047 PVC Pipe Cutter, Ø 42mm</label>
+    <stock>345</stock>
+    <details><![CDATA[<h2>TROY 27047 PVC Pipe Cutter, Ø 42mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>327.91</price1>
+    <tax>20</tax>
+    <barcode>4260122892358</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Delici ve Kesici Aletler</mainCategory>
+    <category>PVC Pipe Cutters</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-27047-pvc-boru-kesici-42mm-pvc-pipe-cutters-troy-4684321-19-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-27047-pvc-boru-kesici--42mm</sourceUrl>
+  </item>
+  <item>
+    <id>1638</id>
+    <code>T 27050</code>
+    <label>TROY 27050 Flat Chisel</label>
+    <stock>28</stock>
+    <details><![CDATA[<h2>TROY 27050 Flat Chisel</h2>]]></details>
+    <currency>TL</currency>
+    <price1>1020.18</price1>
+    <tax>20</tax>
+    <barcode>4260122897865</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Delici ve Kesici Aletler</mainCategory>
+    <category>Chisels</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-27050-ergonomik-sapli-keski-chisels-troy-4685245-16-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-27050-ergonomik-sapli-keski</sourceUrl>
+  </item>
+  <item>
+    <id>1637</id>
+    <code>T 27051</code>
+    <label>TROY 27051 Point Chisel</label>
+    <stock>22</stock>
+    <details><![CDATA[<h2>TROY 27051 Point Chisel</h2>]]></details>
+    <currency>TL</currency>
+    <price1>965.53</price1>
+    <tax>20</tax>
+    <barcode>4260122897872</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Delici ve Kesici Aletler</mainCategory>
+    <category>Chisels</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-27051-ergonomik-sapli-murc-chisels-troy-4682678-16-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-27051-ergonomik-sapli-murc</sourceUrl>
+  </item>
+  <item>
+    <id>420</id>
+    <code>T 27063</code>
+    <label>TROY 27063 PVC Pipe Cutter, Ø 63mm</label>
+    <stock>48</stock>
+    <details><![CDATA[<h2>TROY 27063 PVC Pipe Cutter, Ø 63mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>1147.70</price1>
+    <tax>20</tax>
+    <barcode>4260122892365</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Delici ve Kesici Aletler</mainCategory>
+    <category>PVC Pipe Cutters</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-27063-pvc-boru-kesici-63mm-pvc-pipe-cutters-troy-4684198-42-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-27063-pvc-boru-kesici--63mm</sourceUrl>
+  </item>
+  <item>
+    <id>416</id>
+    <code>T 27064</code>
+    <label>TROY 27064 PVC Pipe Cutter, Ø 64mm</label>
+    <stock>41</stock>
+    <details><![CDATA[<h2>TROY 27064 PVC Pipe Cutter, Ø 64mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>874.44</price1>
+    <tax>20</tax>
+    <barcode>4260122270422</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Delici ve Kesici Aletler</mainCategory>
+    <category>PVC Pipe Cutters</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-27064-pvc-boru-kesici-64mm-pvc-pipe-cutters-troy-4682674-41-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-27064-pvc-boru-kesici--64mm</sourceUrl>
+  </item>
+  <item>
+    <id>2032</id>
+    <code>T 27075</code>
+    <label>TROY 27075 PVC Pipe Cutter, Ø 75mm</label>
+    <stock>83</stock>
+    <details><![CDATA[<h2>TROY 27075 PVC Pipe Cutter, Ø 75mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>1676.01</price1>
+    <tax>20</tax>
+    <barcode>4260122897988</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Delici ve Kesici Aletler</mainCategory>
+    <category>PVC Pipe Cutters</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-27075-pvc-pipe-cutter-75mm-pvc-pipe-cutters-troy-4682954-20-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-27075-pvc-pipe-cutter-75mm</sourceUrl>
+  </item>
+  <item>
+    <id>2944</id>
+    <code>T 27120</code>
+    <label>TROY 27120 Diamond Saw Blade, 200mm</label>
+    <stock>95</stock>
+    <details><![CDATA[<h2>TROY 27120 Diamond Saw Blade, 200mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>619.40</price1>
+    <tax>20</tax>
+    <barcode></barcode>
+    <brand>TROY</brand>
+    <mainCategory>Delici ve Kesici Aletler</mainCategory>
+    <category>Diamond Cutting Discs</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-27120-diamond-saw-blade-200mm-diamond-cutting-discs-troy-4682683-29-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-27120-diamond-saw-blade-200mm</sourceUrl>
+  </item>
+  <item>
+    <id>2945</id>
+    <code>T 27123</code>
+    <label>TROY 27123 Diamond Saw Blade - diameter 230 mm</label>
+    <stock>98</stock>
+    <details><![CDATA[<h2>TROY 27123 Diamond Saw Blade - diameter 230 mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>765.13</price1>
+    <tax>20</tax>
+    <barcode></barcode>
+    <brand>TROY</brand>
+    <mainCategory>Delici ve Kesici Aletler</mainCategory>
+    <category>Diamond Cutting Discs</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-27123-diamond-saw-blade-diameter-230-mm-diamond-cutting-discs-troy-4682685-29-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-27123-diamond-saw-blade-diameter-230-mm</sourceUrl>
+  </item>
+  <item>
+    <id>2030</id>
+    <code>T 27135</code>
+    <label>TROY 27135 Laser Welded Diamond Saw Blade, 350mm</label>
+    <stock>42</stock>
+    <details><![CDATA[<h2>TROY 27135 Laser Welded Diamond Saw Blade, 350mm</h2>]]></details>
+    <currency>TL</currency>
+    <price1>2914.80</price1>
+    <tax>20</tax>
+    <barcode>4260122897346</barcode>
+    <brand>TROY</brand>
+    <mainCategory>Delici ve Kesici Aletler</mainCategory>
+    <category>Diamond Cutting Discs</category>
+    <subCategory></subCategory>
+    <picture1>https://duna.tsoftstatic.com/troy-27135-laser-welded-diamond-saw-blade-350mm-diamond-cutting-discs-troy-4682681-20-O.jpg</picture1>
+    <picture2></picture2>
+    <picture3></picture3>
+    <picture4></picture4>
+    <picture5></picture5>
+    <sourceUrl>https://www.duna.com.tr/troy-27135-laser-welded-diamond-saw-blade-350mm</sourceUrl>
   </item>
 </root>
