@@ -4,6 +4,10 @@ import json
 import html
 import time
 import os
+import math
+import tempfile
+from pathlib import Path
+from decimal import Decimal, InvalidOperation
 
 from collections import Counter
 from urllib.parse import quote, urljoin, urlparse
@@ -18,7 +22,16 @@ FALLBACK_CATEGORY_URLS = [
     BASE_URL + "/boya-tabancasi"
 ]
 
-MAX_PAGE = 100
+MAX_PAGE = 250
+# Kalibrasyon: 16.12.2026'da /all-products'tan eksiksiz okunan 1744 ürün.
+# Gerçek ürün kaldırmalarına %5 tolerans; daha büyük düşüş elle incelenir.
+CATALOG_RETENTION = 0.95
+MIN_CATALOG_PRODUCTS = 1657
+BASELINE_PATH = Path(__file__).resolve().parent / "catalog_baseline.json"
+RETRY_STATUS = {408, 425, 429, 500, 502, 503, 504}
+RETRY_DELAYS = (3, 10, 30)
+HTTP_FAILURE_STREAK = 0
+
 
 
 HEADERS = {
@@ -375,33 +388,44 @@ def duna_giris_yap():
 # HTTP
 # =========================================================
 
+def guvenli_get(url, *, headers=None, params=None, allow_404=False):
+    """Salt okuma isteklerinde geçici ağ/sunucu hatalarını tekrar dene."""
+    global HTTP_FAILURE_STREAK
+    for attempt in range(len(RETRY_DELAYS) + 1):
+        try:
+            response = session.get(
+                url, headers=headers, params=params, timeout=(12, 45),
+                allow_redirects=True,
+            )
+            if allow_404 and response.status_code == 404:
+                HTTP_FAILURE_STREAK = 0
+                return response
+            response.raise_for_status()
+            HTTP_FAILURE_STREAK = 0
+            return response
+        except (requests.Timeout, requests.ConnectionError, requests.HTTPError) as exc:
+            status = getattr(getattr(exc, "response", None), "status_code", None)
+            if isinstance(exc, requests.HTTPError) and status not in RETRY_STATUS:
+                HTTP_FAILURE_STREAK += 1
+                raise
+            if attempt == len(RETRY_DELAYS):
+                HTTP_FAILURE_STREAK += 1
+                raise
+            delay = RETRY_DELAYS[attempt]
+            if status == 429 and exc.response is not None:
+                try:
+                    delay = max(delay, min(60, int(exc.response.headers.get("Retry-After", "0"))))
+                except ValueError:
+                    pass
+            print(f"Geçici HTTP hatası | status={status} | yeniden deneme={attempt+1} | bekleme={delay}s")
+            time.sleep(delay)
+
+
 def sayfa_getir(url, referer=None, params=None):
-
-    headers = {}
-
-    if referer:
-        headers["Referer"] = referer
-
-    final_params = dict(
-        params or {}
-    )
-
-    final_params.setdefault(
-        "language",
-        "tr"
-    )
-
-    response = session.get(
-        url,
-        headers=headers or None,
-        params=final_params,
-        timeout=45,
-        allow_redirects=True
-    )
-
-    response.raise_for_status()
-
-    return response.text
+    headers = {"Referer": referer} if referer else None
+    final_params = dict(params or {})
+    final_params.setdefault("language", "tr")
+    return guvenli_get(url, headers=headers, params=final_params).text
 
 
 # =========================================================
@@ -1599,150 +1623,189 @@ def urun_xml_ekle(
 # ANA ÇALIŞMA
 # =========================================================
 
-def main():
+def referans_katalogu_oku(output):
+    """Sabit son sağlam referansı ve varsa güncel XML'i kayıp kontrolüne al."""
+    baseline = json.loads(BASELINE_PATH.read_text(encoding="utf-8"))
+    ids = {str(x) for x in baseline["ids"]}
+    if len(ids) != baseline["product_count"] or len(ids) < MIN_CATALOG_PRODUCTS:
+        raise RuntimeError("Geçmiş sağlam katalog referansı geçersiz.")
+    prior = set()
+    if output.exists():
+        previous_root = etree.parse(str(output)).getroot()
+        if previous_root.tag != "root":
+            raise RuntimeError("Mevcut XML kök yapısı geçersiz.")
+        prior = {temizle(x.findtext("id")) for x in previous_root.findall("item")}
+        prior.discard("")
+    # Güncel dosya eksikse (ör. 384 kayıt), eski sağlam referans geçerlidir.
+    # Tam bir yeni katalog yayınlandıktan sonra en güncel sürüm esas alınır.
+    reference = prior if len(prior) >= MIN_CATALOG_PRODUCTS else ids
+    return reference, prior
 
-    duna_giris_yap()
 
-    category_urls = (
-        kategori_url_kesfet()
-    )
-
-    root = etree.Element(
-        "root"
-    )
-
-    # Aynı ürün farklı kategorilerde görünse de
-    # XML'e yalnızca bir defa yaz.
-    seen = set()
-
-    toplam_sayfa = 0
-
-    for category_index, category_url in enumerate(
-        category_urls,
-        1
-    ):
-
-        print("")
-        print(
-            f"Kategori okunuyor "
-            f"({category_index}/"
-            f"{len(category_urls)}): "
-            f"{category_url}"
+def katalog_kayip_kontrolu(ids, reference):
+    minimum = max(MIN_CATALOG_PRODUCTS, math.ceil(len(reference) * CATALOG_RETENTION))
+    if len(ids) < minimum:
+        raise RuntimeError(
+            f"XML YAYINLANMADI: {len(ids)} ürün, asgari {minimum}; "
+            "katalog eksik, mevcut duna.xml korundu."
+        )
+    overlap = len(ids & reference)
+    if reference and overlap < math.ceil(len(reference) * CATALOG_RETENTION):
+        raise RuntimeError(
+            f"XML YAYINLANMADI: önceki sağlam katalogdan {len(reference)-overlap} "
+            "ürün eksik; mevcut duna.xml korundu."
         )
 
+
+def sayfa_urun_ids(products, pg):
+    ids = [temizle(p.get("id")) for p in products]
+    if not ids or not all(ids) or len(set(ids)) != len(ids):
+        raise RuntimeError(f"Katalog sayfa {pg}: boş, yinelenen veya eksik ürün kimliği.")
+    return set(ids)
+
+
+def katalog_html_urunleri(html_text, pg):
+    products = product_data_bul(html_text)
+    markers = len(re.findall(r"PRODUCT_DATA\.push\(\s*JSON\.parse\(", html_text))
+    if not sayfa_kategori_mi(html_text) or not products:
+        raise RuntimeError(f"Katalog sayfa {pg}: beklenmeyen boş/uygunsuz yanıt; yayın iptal.")
+    if markers != len(products):
+        raise RuntimeError(f"Katalog sayfa {pg}: ürün verisi ayrıştırma hatası; yayın iptal.")
+    return products
+
+
+def ana_katalog_tara(reference):
+    """Geçmiş loglarda 73 sayfada 1744 ürünü veren tek, doğrulanmış katalog."""
+    first = sayfa_getir(CATALOG_URL)
+    first_products = katalog_html_urunleri(first, 1)
+    page_size = len(first_products)
+    seen_ids = sayfa_urun_ids(first_products, 1)
+    pages = [(1, first, first_products)]
+    print(f"Ana katalog: sayfa 1 | yeni={len(seen_ids)}")
+    previous_size = page_size
+
+    for pg in range(2, MAX_PAGE + 1):
+        # /srv/service/product/products çağrıları geçmişte sürekli 404 verdi.
+        # Gerçek ve doğrulanmış sayfalama adresi /all-products?ps=N.
+        time.sleep(0.35)
+        response = guvenli_get(
+            CATALOG_URL, headers={"Referer": CATALOG_URL},
+            params={"ps": pg}, allow_404=True,
+        )
+        if response.status_code == 404:
+            # 404, T-Soft'ta son sayfadan sonraki beklenen yanıttır.
+            # Ancak tam dolu sayfadan sonra 404 gelirse başka dil parametresiyle
+            # tekrar doğrula; kesilen bir listeyi asla normal son sayma.
+            if previous_size >= page_size:
+                time.sleep(3)
+                response = guvenli_get(
+                    CATALOG_URL, headers={"Referer": CATALOG_URL},
+                    params={"ps": pg, "language": "tr"}, allow_404=True,
+                )
+            if response.status_code == 404:
+                katalog_kayip_kontrolu(seen_ids, reference)
+                # Tam sayfadan sonra 404 ancak en az referans kadar ürün
+                # toplandıysa kabul edilir; aksi halde erken kesilme olabilir.
+                if previous_size >= page_size and len(seen_ids) < len(reference):
+                    raise RuntimeError(f"Katalog sayfa {pg}: erken veya belirsiz 404; yayın iptal.")
+                print(f"Katalog sonu doğrulandı: {pg-1} sayfa, {len(seen_ids)} ürün.")
+                return pages, seen_ids
+
+        products = katalog_html_urunleri(response.text, pg)
+        if previous_size < page_size or len(products) > page_size:
+            raise RuntimeError(f"Katalog sayfa {pg}: tutarsız sayfa boyutu; yayın iptal.")
+        ids = sayfa_urun_ids(products, pg)
+        if ids & seen_ids:
+            raise RuntimeError(f"Katalog sayfa {pg}: tekrar eden ürünler; sayfalama bozuk, yayın iptal.")
+        seen_ids.update(ids)
+        pages.append((pg, response.text, products))
+        previous_size = len(products)
+        print(f"Ana katalog: sayfa {pg} | yeni={len(ids)} | toplam={len(seen_ids)}")
+
+    raise RuntimeError(f"Katalog {MAX_PAGE} sayfa sınırına ulaştı; tamamı doğrulanamadı, yayın iptal.")
+
+
+def xml_dogrula(root, expected_ids, reference):
+    """Katalog sayısı, kimlikler, ürün kodları, stok ve satış fiyatı kontrolü."""
+    if root.tag != "root":
+        raise RuntimeError("XML kök yapısı geçersiz.")
+    items = root.findall("item")
+    ids = [temizle(item.findtext("id")) for item in items]
+    codes = [temizle(item.findtext("code")) for item in items]
+    if len(items) != len(expected_ids) or set(ids) != expected_ids or len(set(ids)) != len(ids):
+        raise RuntimeError("XML ürün kimlikleri kaynakla aynı değil; yayın iptal.")
+    if not all(codes) or len(set(codes)) != len(codes):
+        raise RuntimeError("XML ürün kodu boş veya yinelenmiş; yayın iptal.")
+    katalog_kayip_kontrolu(set(ids), reference)
+    for item, code in zip(items, codes):
+        if not temizle(item.findtext("label")):
+            raise RuntimeError(f"Ürün adı eksik: {code}")
         try:
+            stock = Decimal(temizle(item.findtext("stock")).replace(",", "."))
+            if not stock.is_finite() or stock < 0:
+                raise InvalidOperation
+        except (InvalidOperation, ValueError):
+            raise RuntimeError(f"Stok değeri geçersiz: {code}")
+        price_raw = temizle(item.findtext("price1"))
+        if price_raw:
+            try:
+                price = Decimal(price_raw.replace(",", "."))
+                if not price.is_finite() or price < 0:
+                    raise InvalidOperation
+            except (InvalidOperation, ValueError):
+                raise RuntimeError(f"Fiyat değeri geçersiz: {code}")
+        else:
+            price = Decimal(0)
+        if stock > 0 and price <= 0:
+            raise RuntimeError(f"Stoklu ürünün bayi fiyatı alınamadı: {code}; yayın iptal.")
 
-            first_html = sayfa_getir(
-                category_url
+
+def xml_atomik_yayinla(root, expected_ids, reference, output):
+    # Aynı dizinde geçici dosya: XML tamamen oluşturulup tekrar okunmadan
+    # mevcut canlı dosyaya hiçbir zaman dokunulmaz.
+    xml_dogrula(root, expected_ids, reference)
+    temp = None
+    try:
+        with tempfile.NamedTemporaryFile(dir=output.parent, prefix=".duna-", suffix=".xml", delete=False) as f:
+            temp = Path(f.name)
+            etree.ElementTree(root).write(
+                f, pretty_print=True, xml_declaration=True, encoding="UTF-8"
             )
+            f.flush()
+            os.fsync(f.fileno())
+        xml_dogrula(etree.parse(str(temp)).getroot(), expected_ids, reference)
+        os.replace(temp, output)
+    finally:
+        if temp is not None and temp.exists():
+            temp.unlink()
 
-        except Exception as exc:
 
-            print(
-                "Kategori alinamadi:",
-                exc
-            )
+def main():
+    output = Path("duna.xml")
+    reference, prior = referans_katalogu_oku(output)
+    print(f"Sağlam referans: {len(reference)} | mevcut XML: {len(prior)}")
+    duna_giris_yap()
+    # Önce *bütün* katalog sayfalarını doğrula; eksik katalog için detay
+    # istekleri yapma ve XML yazma. Kategorileri tekrar taramak gereksizdir:
+    # 16.12.2026 başarılı çalışmada 73 ana katalog sayfası = 1744 nihai ürün.
+    pages, expected_ids = ana_katalog_tara(reference)
+    katalog_kayip_kontrolu(expected_ids, reference)
+    root = etree.Element("root")
+    for pg, page_html, products in pages:
+        print(f"Ürünler işleniyor: sayfa {pg}/{len(pages)} | adet={len(products)}")
+        for product in products:
+            # Kaynaktan stok gelmezse 0 varsayıp gerçek stoğu sıfırlama.
+            if product.get("quantity") is None or not temizle(product.get("quantity")):
+                raise RuntimeError(f"Kaynak stok bilgisi eksik: {product.get('id')}")
+            urun_xml_ekle(root, product, page_html)
+            if HTTP_FAILURE_STREAK >= 3:
+                raise RuntimeError("Kaynak ayrıntı isteklerinde art arda hata; yayın iptal.")
+            time.sleep(0.30)
 
-            continue
-
-        sayfalar = (
-            kategori_tum_sayfalar(
-                category_url,
-                first_html
-            )
-        )
-
-        toplam_sayfa += len(
-            sayfalar
-        )
-
-        print(
-            "Kategori toplam sayfa:",
-            len(sayfalar)
-        )
-
-        for (
-            pg,
-            page_html,
-            products
-        ) in sayfalar:
-
-            print(
-                f"Isleniyor "
-                f"pg={pg} | "
-                f"urun={len(products)}"
-            )
-
-            for product in products:
-
-                product_id = temizle(
-                    product.get("id")
-                )
-
-                if not product_id:
-                    continue
-
-                if product_id in seen:
-                    continue
-
-                seen.add(
-                    product_id
-                )
-
-                try:
-
-                    urun_xml_ekle(
-                        root,
-                        product,
-                        page_html
-                    )
-
-                except Exception as exc:
-
-                    print(
-                        "Urun islenirken hata:",
-                        product_id,
-                        exc
-                    )
-
-                time.sleep(0.20)
-
-    etree.ElementTree(
-        root
-    ).write(
-        "duna.xml",
-        pretty_print=True,
-        xml_declaration=True,
-        encoding="UTF-8"
-    )
-
-    print("")
-    print(
-        "================================="
-    )
-
-    print(
-        "duna.xml guncellendi."
-    )
-
-    print(
-        "Toplam kategori:",
-        len(category_urls)
-    )
-
-    print(
-        "Toplam kategori sayfasi:",
-        toplam_sayfa
-    )
-
-    print(
-        "Toplam benzersiz urun:",
-        len(seen)
-    )
-
-    print(
-        "================================="
-    )
+    xml_atomik_yayinla(root, expected_ids, reference, output)
+    print(f"duna.xml güvenli güncellendi | sayfa={len(pages)} | ürün={len(expected_ids)}")
+    kel = [item for item in root.findall("item") if temizle(item.findtext("code")).upper() == "KEL 99439"]
+    print(f"KEL 99439 katalogda: {'EVET' if kel else 'HAYIR'}")
 
 
 if __name__ == "__main__":

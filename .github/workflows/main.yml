@@ -2,6 +2,13 @@ name: Duna XML Otomatik Guncelleme
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - duna_update.py
+      - catalog_baseline.json
+      - test_duna_guard.py
+      - .github/workflows/main.yml
   schedule:
     - cron: "0 */2 * * *"
 
@@ -14,6 +21,7 @@ concurrency:
 
 jobs:
   update-duna-xml:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 120
 
@@ -31,6 +39,9 @@ jobs:
           python -m pip install --upgrade pip
           pip install requests beautifulsoup4 lxml
 
+      - name: Guvenlik testleri
+        run: python -m unittest -v test_duna_guard.py
+
       - name: Duna XML dosyasini guncelle
         env:
           DUNA_USERNAME: ${{ secrets.DUNA_USERNAME }}
@@ -41,7 +52,12 @@ jobs:
         run: |
           git config user.name "duna-xml-bot"
           git config user.email "actions@github.com"
+          git fetch origin main
+          test "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)"
           git add duna.xml
-          git diff --cached --quiet || git commit -m "Duna XML T-Soft dil servisi guncelleme"
-          git pull --rebase origin main
-          git push
+          if git diff --cached --quiet; then
+            echo "XML degismedi."
+          else
+            git commit -m "Duna XML guvenli katalog guncelleme"
+            git push origin HEAD:main
+          fi
